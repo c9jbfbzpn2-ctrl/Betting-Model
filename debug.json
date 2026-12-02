@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:58:23.729235+00:00",
+ "updated": "2026-12-02T02:38:09.338233+00:00",
  "kalshi": {
   "KXNFLGAME": {
    "open_events": 29,
@@ -81,11 +81,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.1100",
-      "yes_ask_dollars": "0.1400",
+      "yes_ask_dollars": "0.1300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1300",
+      "last_price_dollars": "0.1400",
       "volume": null
      }
     ]
@@ -118,8 +118,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9000",
-      "yes_ask_dollars": "0.9400",
+      "yes_bid_dollars": "0.9100",
+      "yes_ask_dollars": "0.9200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -132,12 +132,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8500",
+      "yes_bid_dollars": "0.8600",
       "yes_ask_dollars": "0.8800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8900",
+      "last_price_dollars": "0.8700",
       "volume": null
      }
     ]
@@ -170,7 +170,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1800",
+      "yes_bid_dollars": "0.1700",
       "yes_ask_dollars": "0.1900",
       "no_bid": null,
       "no_ask": null,
@@ -223,7 +223,7 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.1900",
-      "yes_ask_dollars": "0.2400",
+      "yes_ask_dollars": "0.2500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -260,12 +260,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8600",
+      "yes_bid_dollars": "0.8400",
       "yes_ask_dollars": "0.8800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8900",
+      "last_price_dollars": "0.8600",
       "volume": null
      },
      {
@@ -274,8 +274,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.7800",
-      "yes_ask_dollars": "0.8500",
+      "yes_bid_dollars": "0.8000",
+      "yes_ask_dollars": "0.8300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -286,53 +286,53 @@
    }
   },
   "KXNCAAMBGAME": {
-   "open_events": 236,
+   "open_events": 239,
    "sample": {
-    "event_ticker": "KXNCAAMBGAME-26DEC01WAUNCAT",
-    "title": "Washington Adventist vs North Carolina A&T",
+    "event_ticker": "KXNCAAMBGAME-26DEC01ARKUNC",
+    "title": "Arkansas vs North Carolina",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBGAME-26DEC01WAUNCAT-NCAT",
-      "yes_sub_title": "North Carolina A&T",
+      "ticker": "KXNCAAMBGAME-26DEC01ARKUNC-UNC",
+      "yes_sub_title": "North Carolina",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.5900",
+      "yes_ask_dollars": "0.6000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.6000",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBGAME-26DEC01WAUNCAT-WAU",
-      "yes_sub_title": "Washington Adventist",
+      "ticker": "KXNCAAMBGAME-26DEC01ARKUNC-ARK",
+      "yes_sub_title": "Arkansas",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.4000",
+      "yes_ask_dollars": "0.4100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.4100",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBSPREAD": {
-   "open_events": 86,
+   "open_events": 85,
    "sample": {
-    "event_ticker": "KXNCAAMBSPREAD-26DEC01WAUNCAT",
-    "title": "Washington Adventist vs North Carolina A&T: Spread",
+    "event_ticker": "KXNCAAMBSPREAD-26DEC01ARKUNC",
+    "title": "Arkansas vs North Carolina: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC01WAUNCAT-NCAT56",
-      "yes_sub_title": "North Carolina A&T wins by over 55.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC01ARKUNC-UNC27",
+      "yes_sub_title": "North Carolina wins by over 26.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -341,12 +341,12 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0800",
+      "last_price_dollars": "0.0000",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC01WAUNCAT-NCAT51",
-      "yes_sub_title": "North Carolina A&T wins by over 50.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC01ARKUNC-UNC23",
+      "yes_sub_title": "North Carolina wins by over 22.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -359,8 +359,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC01WAUNCAT-NCAT46",
-      "yes_sub_title": "North Carolina A&T wins by over 45.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC01ARKUNC-UNC19",
+      "yes_sub_title": "North Carolina wins by over 18.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -369,22 +369,22 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1200",
+      "last_price_dollars": "0.0100",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBTOTAL": {
-   "open_events": 88,
+   "open_events": 87,
    "sample": {
-    "event_ticker": "KXNCAAMBTOTAL-26DEC01WAUNCAT",
-    "title": "Washington Adventist vs North Carolina A&T: Point Total",
+    "event_ticker": "KXNCAAMBTOTAL-26DEC01ARKUNC",
+    "title": "Arkansas vs North Carolina: Point Total",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC01WAUNCAT-124",
-      "yes_sub_title": "Over 123.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC01ARKUNC-128",
+      "yes_sub_title": "Over 127.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -397,8 +397,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC01WAUNCAT-129",
-      "yes_sub_title": "Over 128.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC01ARKUNC-132",
+      "yes_sub_title": "Over 131.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -411,8 +411,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC01WAUNCAT-134",
-      "yes_sub_title": "Over 133.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC01ARKUNC-136",
+      "yes_sub_title": "Over 135.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -428,72 +428,58 @@
    }
   },
   "KXNBAGAME": {
-   "open_events": 37,
+   "open_events": 35,
    "sample": {
-    "event_ticker": "KXNBAGAME-26DEC01INDCLE",
-    "title": "Indiana vs Cleveland",
+    "event_ticker": "KXNBAGAME-26DEC01ATLMIA",
+    "title": "Atlanta vs Miami",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBAGAME-26DEC01INDCLE-IND",
-      "yes_sub_title": "Indiana",
+      "ticker": "KXNBAGAME-26DEC01ATLMIA-ATL",
+      "yes_sub_title": "Atlanta",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.4600",
-      "yes_ask_dollars": "0.4700",
+      "yes_bid_dollars": "0.3900",
+      "yes_ask_dollars": "0.4000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.4700",
+      "last_price_dollars": "0.4000",
       "volume": null
      },
      {
-      "ticker": "KXNBAGAME-26DEC01INDCLE-CLE",
-      "yes_sub_title": "Cleveland",
+      "ticker": "KXNBAGAME-26DEC01ATLMIA-MIA",
+      "yes_sub_title": "Miami",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.5400",
-      "yes_ask_dollars": "0.5500",
+      "yes_bid_dollars": "0.6000",
+      "yes_ask_dollars": "0.6100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.5500",
+      "last_price_dollars": "0.6100",
       "volume": null
      }
     ]
    }
   },
   "KXNBASPREAD": {
-   "open_events": 10,
+   "open_events": 12,
    "sample": {
-    "event_ticker": "KXNBASPREAD-26DEC01INDCLE",
-    "title": "Indiana vs Cleveland: Spread",
+    "event_ticker": "KXNBASPREAD-26DEC01ATLMIA",
+    "title": "Atlanta vs Miami: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBASPREAD-26DEC01INDCLE-CLE30",
-      "yes_sub_title": "Cleveland wins by over 29.5 points",
+      "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA30",
+      "yes_sub_title": "Miami wins by over 29.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0200",
-      "yes_ask_dollars": "0.0400",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0400",
-      "volume": null
-     },
-     {
-      "ticker": "KXNBASPREAD-26DEC01INDCLE-CLE28",
-      "yes_sub_title": "Cleveland wins by over 27.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0100",
-      "yes_ask_dollars": "0.0400",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -501,69 +487,83 @@
       "volume": null
      },
      {
-      "ticker": "KXNBASPREAD-26DEC01INDCLE-CLE26",
-      "yes_sub_title": "Cleveland wins by over 25.5 points",
+      "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA28",
+      "yes_sub_title": "Miami wins by over 27.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0200",
-      "yes_ask_dollars": "0.0500",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0500",
+      "last_price_dollars": "0.0100",
+      "volume": null
+     },
+     {
+      "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA26",
+      "yes_sub_title": "Miami wins by over 25.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
       "volume": null
      }
     ]
    }
   },
   "KXNBATOTAL": {
-   "open_events": 10,
+   "open_events": 12,
    "sample": {
-    "event_ticker": "KXNBATOTAL-26DEC01INDCLE",
-    "title": "Indiana vs Cleveland: Total Points",
+    "event_ticker": "KXNBATOTAL-26DEC01ATLMIA",
+    "title": "Atlanta vs Miami: Total Points",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBATOTAL-26DEC01INDCLE-210",
-      "yes_sub_title": "Over 209.5 points",
+      "ticker": "KXNBATOTAL-26DEC01ATLMIA-204",
+      "yes_sub_title": "Over 203.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9500",
+      "yes_bid_dollars": "0.9300",
       "yes_ask_dollars": "0.9600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9500",
+      "last_price_dollars": "0.9400",
       "volume": null
      },
      {
-      "ticker": "KXNBATOTAL-26DEC01INDCLE-212",
-      "yes_sub_title": "Over 211.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9100",
-      "yes_ask_dollars": "0.9300",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9500",
-      "volume": null
-     },
-     {
-      "ticker": "KXNBATOTAL-26DEC01INDCLE-214",
-      "yes_sub_title": "Over 213.5 points",
+      "ticker": "KXNBATOTAL-26DEC01ATLMIA-206",
+      "yes_sub_title": "Over 205.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.8900",
-      "yes_ask_dollars": "0.9200",
+      "yes_ask_dollars": "0.9100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9500",
+      "last_price_dollars": "0.9100",
+      "volume": null
+     },
+     {
+      "ticker": "KXNBATOTAL-26DEC01ATLMIA-208",
+      "yes_sub_title": "Over 207.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.8500",
+      "yes_ask_dollars": "0.8700",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.8700",
       "volume": null
      }
     ]
@@ -610,12 +610,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.2000",
-      "yes_ask_dollars": "0.2100",
+      "yes_bid_dollars": "0.2100",
+      "yes_ask_dollars": "0.2200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2100",
+      "last_price_dollars": "0.2200",
       "volume": null
      }
     ]
@@ -639,7 +639,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2000",
+      "last_price_dollars": "0.2100",
       "volume": null
      },
      {
@@ -667,7 +667,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
+      "last_price_dollars": "0.0700",
       "volume": null
      }
     ]
@@ -701,7 +701,7 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.8400",
-      "yes_ask_dollars": "0.8600",
+      "yes_ask_dollars": "0.8500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -714,8 +714,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6400",
-      "yes_ask_dollars": "0.6500",
+      "yes_bid_dollars": "0.6500",
+      "yes_ask_dollars": "0.6600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -730,7 +730,7 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261128-20261201",
+    "dates": "20261128-20261202",
     "limit": "1000"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
@@ -738,7 +738,7 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261128-20261201"
+    "dates": "20261128-20261202"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
   }
@@ -747,18 +747,16 @@
  "kickoff_times": {
   "NFL": 14,
   "College Football": 10,
-  "College Basketball": 424,
-  "NBA": 38,
-  "Premier League": 20
+  "College Basketball": 412,
+  "NBA": 30,
+  "Premier League": 19
  },
  "skipped": {
   "games_no_teams": 0,
-  "stale_or_wide": 2378,
-  "started": 2
+  "stale_or_wide": 2848,
+  "started": 30
  },
  "unmatched_teams": [
-  "College Basketball: Jacksonville St.",
-  "College Basketball: NC St.",
   "College Basketball: New Orleans",
   "College Basketball: USC Upstate",
   "College Basketball: University at Albany",
