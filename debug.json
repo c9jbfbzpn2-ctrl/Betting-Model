@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:38:09.338233+00:00",
+ "updated": "2026-12-02T05:29:31.791121+00:00",
  "kalshi": {
   "KXNFLGAME": {
    "open_events": 29,
@@ -80,7 +80,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1100",
+      "yes_bid_dollars": "0.1000",
       "yes_ask_dollars": "0.1300",
       "no_bid": null,
       "no_ask": null,
@@ -105,11 +105,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.9400",
-      "yes_ask_dollars": "0.9600",
+      "yes_ask_dollars": "0.9500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9600",
+      "last_price_dollars": "0.9400",
       "volume": null
      },
      {
@@ -118,7 +118,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9100",
+      "yes_bid_dollars": "0.9000",
       "yes_ask_dollars": "0.9200",
       "no_bid": null,
       "no_ask": null,
@@ -133,11 +133,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.8600",
-      "yes_ask_dollars": "0.8800",
+      "yes_ask_dollars": "0.8700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8700",
+      "last_price_dollars": "0.8600",
       "volume": null
      }
     ]
@@ -171,11 +171,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.1700",
-      "yes_ask_dollars": "0.1900",
+      "yes_ask_dollars": "0.1800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1900",
+      "last_price_dollars": "0.1700",
       "volume": null
      }
     ]
@@ -195,7 +195,7 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.1000",
-      "yes_ask_dollars": "0.1400",
+      "yes_ask_dollars": "0.1500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -246,8 +246,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9000",
-      "yes_ask_dollars": "0.9400",
+      "yes_bid_dollars": "0.8900",
+      "yes_ask_dollars": "0.9300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -260,8 +260,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8400",
-      "yes_ask_dollars": "0.8800",
+      "yes_bid_dollars": "0.8500",
+      "yes_ask_dollars": "0.8700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -274,8 +274,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8000",
-      "yes_ask_dollars": "0.8300",
+      "yes_bid_dollars": "0.7900",
+      "yes_ask_dollars": "0.8200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -286,58 +286,58 @@
    }
   },
   "KXNCAAMBGAME": {
-   "open_events": 239,
+   "open_events": 218,
    "sample": {
-    "event_ticker": "KXNCAAMBGAME-26DEC01ARKUNC",
-    "title": "Arkansas vs North Carolina",
+    "event_ticker": "KXNCAAMBGAME-26DEC02BOBJWEBB",
+    "title": "Bob Jones vs Gardner-Webb",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBGAME-26DEC01ARKUNC-UNC",
-      "yes_sub_title": "North Carolina",
+      "ticker": "KXNCAAMBGAME-26DEC02BOBJWEBB-WEBB",
+      "yes_sub_title": "Gardner-Webb",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.5900",
-      "yes_ask_dollars": "0.6000",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6000",
+      "last_price_dollars": "0.9900",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBGAME-26DEC01ARKUNC-ARK",
-      "yes_sub_title": "Arkansas",
+      "ticker": "KXNCAAMBGAME-26DEC02BOBJWEBB-BOBJ",
+      "yes_sub_title": "Bob Jones",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.4000",
-      "yes_ask_dollars": "0.4100",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.4100",
+      "last_price_dollars": "0.0100",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBSPREAD": {
-   "open_events": 85,
+   "open_events": 63,
    "sample": {
-    "event_ticker": "KXNCAAMBSPREAD-26DEC01ARKUNC",
-    "title": "Arkansas vs North Carolina: Spread",
+    "event_ticker": "KXNCAAMBSPREAD-26DEC02BOBJWEBB",
+    "title": "Bob Jones vs Gardner-Webb: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC01ARKUNC-UNC27",
-      "yes_sub_title": "North Carolina wins by over 26.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC02BOBJWEBB-WEBB46",
+      "yes_sub_title": "Gardner-Webb wins by over 45.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.0800",
+      "yes_ask_dollars": "0.9900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -345,136 +345,136 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC01ARKUNC-UNC23",
-      "yes_sub_title": "North Carolina wins by over 22.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC02BOBJWEBB-WEBB41",
+      "yes_sub_title": "Gardner-Webb wins by over 40.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.1000",
+      "yes_ask_dollars": "0.9900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0000",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC01ARKUNC-UNC19",
-      "yes_sub_title": "North Carolina wins by over 18.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC02BOBJWEBB-WEBB36",
+      "yes_sub_title": "Gardner-Webb wins by over 35.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.1200",
+      "yes_ask_dollars": "0.9900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0000",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBTOTAL": {
-   "open_events": 87,
+   "open_events": 63,
    "sample": {
-    "event_ticker": "KXNCAAMBTOTAL-26DEC01ARKUNC",
-    "title": "Arkansas vs North Carolina: Point Total",
+    "event_ticker": "KXNCAAMBTOTAL-26DEC02BOBJWEBB",
+    "title": "Bob Jones vs Gardner-Webb: Point Total",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC01ARKUNC-128",
-      "yes_sub_title": "Over 127.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC02BOBJWEBB-129",
+      "yes_sub_title": "Over 128.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.0300",
+      "yes_ask_dollars": "0.9100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.0300",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC01ARKUNC-132",
-      "yes_sub_title": "Over 131.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC02BOBJWEBB-134",
+      "yes_sub_title": "Over 133.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.0300",
+      "yes_ask_dollars": "0.9900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.0000",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC01ARKUNC-136",
-      "yes_sub_title": "Over 135.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC02BOBJWEBB-138",
+      "yes_sub_title": "Over 137.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.0100",
+      "yes_ask_dollars": "0.9900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.0000",
       "volume": null
      }
     ]
    }
   },
   "KXNBAGAME": {
-   "open_events": 35,
+   "open_events": 31,
    "sample": {
-    "event_ticker": "KXNBAGAME-26DEC01ATLMIA",
-    "title": "Atlanta vs Miami",
+    "event_ticker": "KXNBAGAME-26DEC01UTAGSW",
+    "title": "Utah vs Golden State",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBAGAME-26DEC01ATLMIA-ATL",
-      "yes_sub_title": "Atlanta",
+      "ticker": "KXNBAGAME-26DEC01UTAGSW-UTA",
+      "yes_sub_title": "Utah",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.3900",
-      "yes_ask_dollars": "0.4000",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.4000",
+      "last_price_dollars": "0.9900",
       "volume": null
      },
      {
-      "ticker": "KXNBAGAME-26DEC01ATLMIA-MIA",
-      "yes_sub_title": "Miami",
+      "ticker": "KXNBAGAME-26DEC01UTAGSW-GSW",
+      "yes_sub_title": "Golden State",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6000",
-      "yes_ask_dollars": "0.6100",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6100",
+      "last_price_dollars": "0.0100",
       "volume": null
      }
     ]
    }
   },
   "KXNBASPREAD": {
-   "open_events": 12,
+   "open_events": 17,
    "sample": {
-    "event_ticker": "KXNBASPREAD-26DEC01ATLMIA",
-    "title": "Atlanta vs Miami: Spread",
+    "event_ticker": "KXNBASPREAD-26DEC01UTAGSW",
+    "title": "Utah vs Golden State: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA30",
-      "yes_sub_title": "Miami wins by over 29.5 points",
+      "ticker": "KXNBASPREAD-26DEC01UTAGSW-GSW31",
+      "yes_sub_title": "Golden State wins by over 30.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -487,8 +487,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA28",
-      "yes_sub_title": "Miami wins by over 27.5 points",
+      "ticker": "KXNBASPREAD-26DEC01UTAGSW-GSW29",
+      "yes_sub_title": "Golden State wins by over 28.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -501,8 +501,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA26",
-      "yes_sub_title": "Miami wins by over 25.5 points",
+      "ticker": "KXNBASPREAD-26DEC01UTAGSW-GSW27",
+      "yes_sub_title": "Golden State wins by over 26.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -518,52 +518,52 @@
    }
   },
   "KXNBATOTAL": {
-   "open_events": 12,
+   "open_events": 17,
    "sample": {
-    "event_ticker": "KXNBATOTAL-26DEC01ATLMIA",
-    "title": "Atlanta vs Miami: Total Points",
+    "event_ticker": "KXNBATOTAL-26DEC01UTAGSW",
+    "title": "Utah vs Golden State: Total Points",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBATOTAL-26DEC01ATLMIA-204",
-      "yes_sub_title": "Over 203.5 points",
+      "ticker": "KXNBATOTAL-26DEC01UTAGSW-187",
+      "yes_sub_title": "Over 186.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9300",
-      "yes_ask_dollars": "0.9600",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9400",
+      "last_price_dollars": "0.9900",
       "volume": null
      },
      {
-      "ticker": "KXNBATOTAL-26DEC01ATLMIA-206",
-      "yes_sub_title": "Over 205.5 points",
+      "ticker": "KXNBATOTAL-26DEC01UTAGSW-189",
+      "yes_sub_title": "Over 188.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8900",
-      "yes_ask_dollars": "0.9100",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9100",
+      "last_price_dollars": "0.9900",
       "volume": null
      },
      {
-      "ticker": "KXNBATOTAL-26DEC01ATLMIA-208",
-      "yes_sub_title": "Over 207.5 points",
+      "ticker": "KXNBATOTAL-26DEC01UTAGSW-191",
+      "yes_sub_title": "Over 190.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8500",
-      "yes_ask_dollars": "0.8700",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8700",
+      "last_price_dollars": "0.9900",
       "volume": null
      }
     ]
@@ -582,12 +582,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6100",
-      "yes_ask_dollars": "0.6200",
+      "yes_bid_dollars": "0.6000",
+      "yes_ask_dollars": "0.6100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6200",
+      "last_price_dollars": "0.6100",
       "volume": null
      },
      {
@@ -610,12 +610,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.2100",
-      "yes_ask_dollars": "0.2200",
+      "yes_bid_dollars": "0.2000",
+      "yes_ask_dollars": "0.2100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2200",
+      "last_price_dollars": "0.2100",
       "volume": null
      }
     ]
@@ -639,7 +639,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2100",
+      "last_price_dollars": "0.1900",
       "volume": null
      },
      {
@@ -648,12 +648,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.3700",
-      "yes_ask_dollars": "0.3800",
+      "yes_bid_dollars": "0.3600",
+      "yes_ask_dollars": "0.3700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.3800",
+      "last_price_dollars": "0.3700",
       "volume": null
      },
      {
@@ -662,7 +662,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0500",
+      "yes_bid_dollars": "0.0600",
       "yes_ask_dollars": "0.0700",
       "no_bid": null,
       "no_ask": null,
@@ -714,12 +714,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6500",
-      "yes_ask_dollars": "0.6600",
+      "yes_bid_dollars": "0.6400",
+      "yes_ask_dollars": "0.6500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6600",
+      "last_price_dollars": "0.6500",
       "volume": null
      }
     ]
@@ -747,14 +747,14 @@
  "kickoff_times": {
   "NFL": 14,
   "College Football": 10,
-  "College Basketball": 412,
+  "College Basketball": 413,
   "NBA": 30,
   "Premier League": 19
  },
  "skipped": {
   "games_no_teams": 0,
-  "stale_or_wide": 2848,
-  "started": 30
+  "stale_or_wide": 2565,
+  "started": 2
  },
  "unmatched_teams": [
   "College Basketball: New Orleans",
