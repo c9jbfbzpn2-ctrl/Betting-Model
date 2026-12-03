@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:50:58.316220+00:00",
+ "updated": "2026-12-03T05:37:38.781792+00:00",
  "kalshi": {
   "KXNFLGAME": {
    "open_events": 29,
@@ -81,7 +81,7 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.1200",
-      "yes_ask_dollars": "0.1300",
+      "yes_ask_dollars": "0.1400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -105,11 +105,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.9400",
-      "yes_ask_dollars": "0.9600",
+      "yes_ask_dollars": "0.9500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9500",
+      "last_price_dollars": "0.9400",
       "volume": null
      },
      {
@@ -222,7 +222,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.2000",
+      "yes_bid_dollars": "0.2100",
       "yes_ask_dollars": "0.2300",
       "no_bid": null,
       "no_ask": null,
@@ -275,7 +275,7 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.7800",
-      "yes_ask_dollars": "0.8200",
+      "yes_ask_dollars": "0.8100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -286,53 +286,53 @@
    }
   },
   "KXNCAAMBGAME": {
-   "open_events": 207,
+   "open_events": 188,
    "sample": {
-    "event_ticker": "KXNCAAMBGAME-26DEC02ARPBSLU",
-    "title": "Arkansas-Pine Bluff vs Saint Louis",
+    "event_ticker": "KXNCAAMBGAME-26DEC02WASHUSC",
+    "title": "Washington vs USC",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBGAME-26DEC02ARPBSLU-SLU",
-      "yes_sub_title": "Saint Louis",
+      "ticker": "KXNCAAMBGAME-26DEC02WASHUSC-USC",
+      "yes_sub_title": "USC",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.9200",
+      "yes_ask_dollars": "0.9300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.9200",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBGAME-26DEC02ARPBSLU-ARPB",
-      "yes_sub_title": "Arkansas-Pine Bluff",
+      "ticker": "KXNCAAMBGAME-26DEC02WASHUSC-WASH",
+      "yes_sub_title": "Washington",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.0700",
+      "yes_ask_dollars": "0.0800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0800",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBSPREAD": {
-   "open_events": 43,
+   "open_events": 25,
    "sample": {
-    "event_ticker": "KXNCAAMBSPREAD-26DEC02ARPBSLU",
-    "title": "Arkansas-Pine Bluff vs Saint Louis: Spread",
+    "event_ticker": "KXNCAAMBSPREAD-26DEC02WASHUSC",
+    "title": "Washington vs USC: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC02ARPBSLU-SLU68",
-      "yes_sub_title": "Saint Louis wins by over 67.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC02WASHUSC-USC40",
+      "yes_sub_title": "USC wins by over 39.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -341,50 +341,50 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0200",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC02ARPBSLU-SLU67",
-      "yes_sub_title": "Saint Louis wins by over 66.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC02WASHUSC-USC38",
+      "yes_sub_title": "USC wins by over 37.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.0000",
       "yes_ask_dollars": "0.0100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0100",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC02ARPBSLU-SLU62",
-      "yes_sub_title": "Saint Louis wins by over 61.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0100",
-      "yes_ask_dollars": "0.0700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
       "last_price_dollars": "0.0500",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC02WASHUSC-USC34",
+      "yes_sub_title": "USC wins by over 33.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBTOTAL": {
-   "open_events": 44,
+   "open_events": 25,
    "sample": {
-    "event_ticker": "KXNCAAMBTOTAL-26DEC02ARPBSLU",
-    "title": "Arkansas-Pine Bluff vs Saint Louis: Point Total",
+    "event_ticker": "KXNCAAMBTOTAL-26DEC02WASHUSC",
+    "title": "Washington vs USC: Point Total",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC02ARPBSLU-129",
-      "yes_sub_title": "Over 128.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC02WASHUSC-125",
+      "yes_sub_title": "Over 124.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -397,8 +397,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC02ARPBSLU-134",
-      "yes_sub_title": "Over 133.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC02WASHUSC-127",
+      "yes_sub_title": "Over 126.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -411,8 +411,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC02ARPBSLU-138",
-      "yes_sub_title": "Over 137.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC02WASHUSC-128",
+      "yes_sub_title": "Over 127.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -428,15 +428,53 @@
    }
   },
   "KXNBAGAME": {
-   "open_events": 27,
+   "open_events": 19,
    "sample": {
-    "event_ticker": "KXNBAGAME-26DEC02CHABOS",
-    "title": "Charlotte vs Boston",
+    "event_ticker": "KXNBAGAME-26DEC02MINLAC",
+    "title": "Minnesota vs Los Angeles C",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBAGAME-26DEC02CHABOS-CHA",
-      "yes_sub_title": "Charlotte",
+      "ticker": "KXNBAGAME-26DEC02MINLAC-MIN",
+      "yes_sub_title": "Minnesota",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.7900",
+      "yes_ask_dollars": "0.8000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.7900",
+      "volume": null
+     },
+     {
+      "ticker": "KXNBAGAME-26DEC02MINLAC-LAC",
+      "yes_sub_title": "Los Angeles C",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.2000",
+      "yes_ask_dollars": "0.2100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.2100",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNBASPREAD": {
+   "open_events": 8,
+   "sample": {
+    "event_ticker": "KXNBASPREAD-26DEC02MINLAC",
+    "title": "Minnesota vs Los Angeles C: Spread",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNBASPREAD-26DEC02MINLAC-LAC24",
+      "yes_sub_title": "Los Angeles C wins by over 23.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -449,60 +487,22 @@
       "volume": null
      },
      {
-      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
-      "yes_sub_title": "Boston",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9900",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNBASPREAD": {
-   "open_events": 14,
-   "sample": {
-    "event_ticker": "KXNBASPREAD-26DEC02CHABOS",
-    "title": "Charlotte vs Boston: Spread",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNBASPREAD-26DEC02CHABOS-BOS39",
-      "yes_sub_title": "Boston wins by over 38.5 points",
+      "ticker": "KXNBASPREAD-26DEC02MINLAC-LAC22",
+      "yes_sub_title": "Los Angeles C wins by over 21.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0400",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0300",
+      "last_price_dollars": "0.0100",
       "volume": null
      },
      {
-      "ticker": "KXNBASPREAD-26DEC02CHABOS-BOS37",
-      "yes_sub_title": "Boston wins by over 36.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0200",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0200",
-      "volume": null
-     },
-     {
-      "ticker": "KXNBASPREAD-26DEC02CHABOS-BOS35",
-      "yes_sub_title": "Boston wins by over 34.5 points",
+      "ticker": "KXNBASPREAD-26DEC02MINLAC-LAC20",
+      "yes_sub_title": "Los Angeles C wins by over 19.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -518,15 +518,15 @@
    }
   },
   "KXNBATOTAL": {
-   "open_events": 14,
+   "open_events": 8,
    "sample": {
-    "event_ticker": "KXNBATOTAL-26DEC02CHABOS",
-    "title": "Charlotte vs Boston: Total Points",
+    "event_ticker": "KXNBATOTAL-26DEC02MINLAC",
+    "title": "Minnesota vs Los Angeles C: Total Points",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBATOTAL-26DEC02CHABOS-177",
-      "yes_sub_title": "Over 176.5 points",
+      "ticker": "KXNBATOTAL-26DEC02MINLAC-189",
+      "yes_sub_title": "Over 188.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -539,8 +539,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNBATOTAL-26DEC02CHABOS-179",
-      "yes_sub_title": "Over 178.5 points",
+      "ticker": "KXNBATOTAL-26DEC02MINLAC-191",
+      "yes_sub_title": "Over 190.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -553,8 +553,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNBATOTAL-26DEC02CHABOS-181",
-      "yes_sub_title": "Over 180.5 points",
+      "ticker": "KXNBATOTAL-26DEC02MINLAC-193",
+      "yes_sub_title": "Over 192.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -587,7 +587,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.5400",
+      "last_price_dollars": "0.5500",
       "volume": null
      },
      {
@@ -601,7 +601,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1900",
+      "last_price_dollars": "0.2000",
       "volume": null
      },
      {
@@ -639,7 +639,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1300",
+      "last_price_dollars": "0.1200",
       "volume": null
      },
      {
@@ -653,7 +653,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.3000",
+      "last_price_dollars": "0.3100",
       "volume": null
      },
      {
@@ -667,7 +667,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0600",
+      "last_price_dollars": "0.0700",
       "volume": null
      }
     ]
@@ -691,7 +691,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9300",
+      "last_price_dollars": "0.9400",
       "volume": null
      },
      {
@@ -700,12 +700,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.7600",
-      "yes_ask_dollars": "0.7700",
+      "yes_bid_dollars": "0.7500",
+      "yes_ask_dollars": "0.7600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.7700",
+      "last_price_dollars": "0.7600",
       "volume": null
      },
      {
@@ -753,8 +753,8 @@
  },
  "skipped": {
   "games_no_teams": 0,
-  "stale_or_wide": 1146,
-  "started": 29
+  "stale_or_wide": 754,
+  "started": 2
  },
  "unmatched_teams": [
   "College Basketball: Jacksonville St.",
