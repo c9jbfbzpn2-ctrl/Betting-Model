@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:41:08.187974+00:00",
+ "updated": "2026-12-06T02:25:36.955753+00:00",
  "kalshi": {
   "KXNFLGAME": {
    "open_events": 28,
@@ -52,7 +52,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1500",
+      "yes_bid_dollars": "0.1400",
       "yes_ask_dollars": "0.1700",
       "no_bid": null,
       "no_ask": null,
@@ -80,12 +80,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.2400",
+      "yes_bid_dollars": "0.2500",
       "yes_ask_dollars": "0.2600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2400",
+      "last_price_dollars": "0.2500",
       "volume": null
      }
     ]
@@ -104,8 +104,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9200",
-      "yes_ask_dollars": "0.9300",
+      "yes_bid_dollars": "0.9100",
+      "yes_ask_dollars": "0.9200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -144,105 +144,105 @@
    }
   },
   "KXNCAAFGAME": {
-   "open_events": 12,
+   "open_events": 4,
    "sample": {
-    "event_ticker": "KXNCAAFGAME-26DEC05TOLBUFF",
-    "title": "Toledo vs Buffalo",
+    "event_ticker": "KXNCAAFGAME-26DEC05INDUCLA",
+    "title": "Indiana vs UCLA",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFGAME-26DEC05TOLBUFF-BUFF",
-      "yes_sub_title": "Buffalo",
+      "ticker": "KXNCAAFGAME-26DEC05INDUCLA-UCLA",
+      "yes_sub_title": "UCLA",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0700",
-      "yes_ask_dollars": "0.0800",
+      "yes_bid_dollars": "0.1500",
+      "yes_ask_dollars": "0.1600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0800",
+      "last_price_dollars": "0.1600",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFGAME-26DEC05TOLBUFF-TOL",
-      "yes_sub_title": "Toledo",
+      "ticker": "KXNCAAFGAME-26DEC05INDUCLA-IND",
+      "yes_sub_title": "Indiana",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9200",
-      "yes_ask_dollars": "0.9300",
+      "yes_bid_dollars": "0.8400",
+      "yes_ask_dollars": "0.8500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9200",
+      "last_price_dollars": "0.8500",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAFSPREAD": {
-   "open_events": 12,
+   "open_events": 4,
    "sample": {
-    "event_ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF",
-    "title": "Toledo vs Buffalo: Spread",
+    "event_ticker": "KXNCAAFSPREAD-26DEC05INDUCLA",
+    "title": "Indiana vs UCLA: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-BUFF15",
-      "yes_sub_title": "Buffalo wins by over 14.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC05INDUCLA-IND31",
+      "yes_sub_title": "Indiana wins by over 30.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.0600",
+      "yes_ask_dollars": "0.0900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0600",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-BUFF14",
-      "yes_sub_title": "Buffalo wins by over 13.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC05INDUCLA-IND28",
+      "yes_sub_title": "Indiana wins by over 27.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0200",
+      "yes_bid_dollars": "0.0200",
+      "yes_ask_dollars": "0.1100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0200",
+      "last_price_dollars": "0.0700",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-BUFF12",
-      "yes_sub_title": "Buffalo wins by over 11.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC05INDUCLA-IND25",
+      "yes_sub_title": "Indiana wins by over 24.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0200",
+      "yes_bid_dollars": "0.1100",
+      "yes_ask_dollars": "0.1500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0200",
+      "last_price_dollars": "0.1700",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAFTOTAL": {
-   "open_events": 12,
+   "open_events": 4,
    "sample": {
-    "event_ticker": "KXNCAAFTOTAL-26DEC05TOLBUFF",
-    "title": "Toledo vs Buffalo: Total Points",
+    "event_ticker": "KXNCAAFTOTAL-26DEC05INDUCLA",
+    "title": "Indiana vs UCLA: Total Points",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFTOTAL-26DEC05TOLBUFF-18",
-      "yes_sub_title": "Over 17.5 points",
+      "ticker": "KXNCAAFTOTAL-26DEC05INDUCLA-20",
+      "yes_sub_title": "Over 19.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -255,8 +255,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAFTOTAL-26DEC05TOLBUFF-21",
-      "yes_sub_title": "Over 20.5 points",
+      "ticker": "KXNCAAFTOTAL-26DEC05INDUCLA-23",
+      "yes_sub_title": "Over 22.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -269,8 +269,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAFTOTAL-26DEC05TOLBUFF-24",
-      "yes_sub_title": "Over 23.5 points",
+      "ticker": "KXNCAAFTOTAL-26DEC05INDUCLA-26",
+      "yes_sub_title": "Over 25.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -286,81 +286,53 @@
    }
   },
   "KXNCAAMBGAME": {
-   "open_events": 193,
+   "open_events": 153,
    "sample": {
-    "event_ticker": "KXNCAAMBGAME-26DEC05EMUBALL",
-    "title": "Eastern Michigan vs Ball St.",
+    "event_ticker": "KXNCAAMBGAME-26DEC05ARMYALBY",
+    "title": "Army vs University at Albany",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBGAME-26DEC05EMUBALL-BALL",
-      "yes_sub_title": "Ball St.",
+      "ticker": "KXNCAAMBGAME-26DEC05ARMYALBY-ALBY",
+      "yes_sub_title": "University at Albany",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.3200",
-      "yes_ask_dollars": "0.3900",
+      "yes_bid_dollars": "0.4900",
+      "yes_ask_dollars": "0.5000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.3200",
+      "last_price_dollars": "0.4900",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBGAME-26DEC05EMUBALL-EMU",
-      "yes_sub_title": "Eastern Michigan",
+      "ticker": "KXNCAAMBGAME-26DEC05ARMYALBY-ARMY",
+      "yes_sub_title": "Army",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.5800",
-      "yes_ask_dollars": "0.6600",
+      "yes_bid_dollars": "0.5100",
+      "yes_ask_dollars": "0.5200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6400",
+      "last_price_dollars": "0.5200",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBSPREAD": {
-   "open_events": 111,
+   "open_events": 57,
    "sample": {
-    "event_ticker": "KXNCAAMBSPREAD-26DEC05EMUBALL",
-    "title": "Eastern Michigan vs Ball St.: Spread",
+    "event_ticker": "KXNCAAMBSPREAD-26DEC05ARMYALBY",
+    "title": "Army vs University at Albany: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC05EMUBALL-BALL21",
-      "yes_sub_title": "Ball St. wins by over 20.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0100",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC05EMUBALL-BALL18",
-      "yes_sub_title": "Ball St. wins by over 17.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0800",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC05EMUBALL-BALL17",
-      "yes_sub_title": "Ball St. wins by over 16.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC05ARMYALBY-ALBY26",
+      "yes_sub_title": "University at Albany wins by over 25.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -371,20 +343,48 @@
       "last_price": null,
       "last_price_dollars": "0.0100",
       "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC05ARMYALBY-ALBY21",
+      "yes_sub_title": "University at Albany wins by over 20.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0200",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC05ARMYALBY-ALBY16",
+      "yes_sub_title": "University at Albany wins by over 15.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
      }
     ]
    }
   },
   "KXNCAAMBTOTAL": {
-   "open_events": 121,
+   "open_events": 57,
    "sample": {
-    "event_ticker": "KXNCAAMBTOTAL-26DEC05EMUBALL",
-    "title": "Eastern Michigan vs Ball St.: Point Total",
+    "event_ticker": "KXNCAAMBTOTAL-26DEC05ARMYALBY",
+    "title": "Army vs University at Albany: Point Total",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC05EMUBALL-105",
-      "yes_sub_title": "Over 104.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC05ARMYALBY-103",
+      "yes_sub_title": "Over 102.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -397,8 +397,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC05EMUBALL-106",
-      "yes_sub_title": "Over 105.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC05ARMYALBY-108",
+      "yes_sub_title": "Over 107.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -411,8 +411,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC05EMUBALL-107",
-      "yes_sub_title": "Over 106.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC05ARMYALBY-113",
+      "yes_sub_title": "Over 112.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -440,12 +440,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6500",
-      "yes_ask_dollars": "0.6600",
+      "yes_bid_dollars": "0.7900",
+      "yes_ask_dollars": "0.8000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6600",
+      "last_price_dollars": "0.8000",
       "volume": null
      },
      {
@@ -454,12 +454,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.3400",
-      "yes_ask_dollars": "0.3500",
+      "yes_bid_dollars": "0.2000",
+      "yes_ask_dollars": "0.2100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.3500",
+      "last_price_dollars": "0.2100",
       "volume": null
      }
     ]
@@ -479,11 +479,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0300",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
+      "last_price_dollars": "0.0100",
       "volume": null
      },
      {
@@ -493,11 +493,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0400",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0200",
+      "last_price_dollars": "0.0100",
       "volume": null
      },
      {
@@ -506,12 +506,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0100",
-      "yes_ask_dollars": "0.0400",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
+      "last_price_dollars": "0.0100",
       "volume": null
      }
     ]
@@ -530,12 +530,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9400",
-      "yes_ask_dollars": "0.9500",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9500",
+      "last_price_dollars": "0.9900",
       "volume": null
      },
      {
@@ -544,12 +544,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9100",
-      "yes_ask_dollars": "0.9400",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8900",
+      "last_price_dollars": "0.9900",
       "volume": null
      },
      {
@@ -558,41 +558,27 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8900",
-      "yes_ask_dollars": "0.9300",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
+      "last_price_dollars": "0.9900",
       "volume": null
      }
     ]
    }
   },
   "KXEPLGAME": {
-   "open_events": 19,
+   "open_events": 22,
    "sample": {
-    "event_ticker": "KXEPLGAME-26DEC05BREMCI",
-    "title": "Brentford vs Manchester City",
+    "event_ticker": "KXEPLGAME-26DEC06EVEFUL",
+    "title": "Everton vs Fulham",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXEPLGAME-26DEC05BREMCI-BRE",
-      "yes_sub_title": "Brentford",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.2700",
-      "yes_ask_dollars": "0.2800",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.2700",
-      "volume": null
-     },
-     {
-      "ticker": "KXEPLGAME-26DEC05BREMCI-MCI",
-      "yes_sub_title": "Manchester City",
+      "ticker": "KXEPLGAME-26DEC06EVEFUL-EVE",
+      "yes_sub_title": "Everton",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -605,121 +591,135 @@
       "volume": null
      },
      {
-      "ticker": "KXEPLGAME-26DEC05BREMCI-TIE",
-      "yes_sub_title": "Tie",
+      "ticker": "KXEPLGAME-26DEC06EVEFUL-FUL",
+      "yes_sub_title": "Fulham",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.3100",
-      "yes_ask_dollars": "0.3200",
+      "yes_bid_dollars": "0.3000",
+      "yes_ask_dollars": "0.3100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
       "last_price_dollars": "0.3200",
+      "volume": null
+     },
+     {
+      "ticker": "KXEPLGAME-26DEC06EVEFUL-TIE",
+      "yes_sub_title": "Tie",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.2800",
+      "yes_ask_dollars": "0.2900",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.2900",
       "volume": null
      }
     ]
    }
   },
   "KXEPLSPREAD": {
-   "open_events": 8,
+   "open_events": 7,
    "sample": {
-    "event_ticker": "KXEPLSPREAD-26DEC05BREMCI",
-    "title": "Brentford vs Manchester City: Spread",
+    "event_ticker": "KXEPLSPREAD-26DEC06EVEFUL",
+    "title": "Everton vs Fulham: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXEPLSPREAD-26DEC05BREMCI-BRE3",
-      "yes_sub_title": "Brentford wins by more than 2.5 goals",
+      "ticker": "KXEPLSPREAD-26DEC06EVEFUL-EVE3",
+      "yes_sub_title": "Everton wins by more than 2.5 goals",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0200",
-      "yes_ask_dollars": "0.0300",
+      "yes_bid_dollars": "0.0600",
+      "yes_ask_dollars": "0.0700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0300",
+      "last_price_dollars": "0.0700",
       "volume": null
      },
      {
-      "ticker": "KXEPLSPREAD-26DEC05BREMCI-BRE2",
-      "yes_sub_title": "Brentford wins by more than 1.5 goals",
+      "ticker": "KXEPLSPREAD-26DEC06EVEFUL-EVE2",
+      "yes_sub_title": "Everton wins by more than 1.5 goals",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0800",
-      "yes_ask_dollars": "0.0900",
+      "yes_bid_dollars": "0.1800",
+      "yes_ask_dollars": "0.1900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0900",
+      "last_price_dollars": "0.1900",
       "volume": null
      },
      {
-      "ticker": "KXEPLSPREAD-26DEC05BREMCI-MCI2",
-      "yes_sub_title": "Manchester City wins by more than 1.5 goals",
+      "ticker": "KXEPLSPREAD-26DEC06EVEFUL-FUL2",
+      "yes_sub_title": "Fulham wins by more than 1.5 goals",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1500",
-      "yes_ask_dollars": "0.1600",
+      "yes_bid_dollars": "0.1200",
+      "yes_ask_dollars": "0.1300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1400",
+      "last_price_dollars": "0.1300",
       "volume": null
      }
     ]
    }
   },
   "KXEPLTOTAL": {
-   "open_events": 8,
+   "open_events": 7,
    "sample": {
-    "event_ticker": "KXEPLTOTAL-26DEC05BREMCI",
-    "title": "Brentford vs Manchester City: Total Goals",
+    "event_ticker": "KXEPLTOTAL-26DEC06EVEFUL",
+    "title": "Everton vs Fulham: Total Goals",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXEPLTOTAL-26DEC05BREMCI-1",
+      "ticker": "KXEPLTOTAL-26DEC06EVEFUL-1",
       "yes_sub_title": "Over 0.5 goals scored",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8700",
-      "yes_ask_dollars": "0.8800",
+      "yes_bid_dollars": "0.9200",
+      "yes_ask_dollars": "0.9300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8800",
+      "last_price_dollars": "0.9200",
       "volume": null
      },
      {
-      "ticker": "KXEPLTOTAL-26DEC05BREMCI-2",
+      "ticker": "KXEPLTOTAL-26DEC06EVEFUL-2",
       "yes_sub_title": "Over 1.5 goals scored",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6000",
-      "yes_ask_dollars": "0.6100",
+      "yes_bid_dollars": "0.7400",
+      "yes_ask_dollars": "0.7500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6100",
+      "last_price_dollars": "0.7400",
       "volume": null
      },
      {
-      "ticker": "KXEPLTOTAL-26DEC05BREMCI-3",
+      "ticker": "KXEPLTOTAL-26DEC06EVEFUL-3",
       "yes_sub_title": "Over 2.5 goals scored",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.3100",
-      "yes_ask_dollars": "0.3200",
+      "yes_bid_dollars": "0.4800",
+      "yes_ask_dollars": "0.4900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.3200",
+      "last_price_dollars": "0.4800",
       "volume": null
      }
     ]
@@ -730,7 +730,7 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261201-20261205",
+    "dates": "20261201-20261206",
     "limit": "1000"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
@@ -738,34 +738,30 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261201-20261205"
+    "dates": "20261201-20261206"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
   }
  ],
  "espn_style": "day",
  "kickoff_times": {
-  "NFL": 14,
-  "College Football": 7,
-  "College Basketball": 430,
-  "NBA": 33,
-  "Premier League": 14
+  "NFL": 27,
+  "College Football": 2,
+  "College Basketball": 345,
+  "NBA": 38,
+  "Premier League": 12
  },
  "skipped": {
   "games_no_teams": 0,
-  "stale_or_wide": 1401,
-  "started": 41
+  "stale_or_wide": 653,
+  "started": 28
  },
  "unmatched_teams": [
   "College Basketball: Jacksonville St.",
   "College Basketball: NC St.",
   "College Basketball: New Orleans",
-  "College Basketball: USC Upstate",
   "College Basketball: University at Albany",
-  "College Basketball: York College (NY)",
-  "College Football: Alabama A&M",
-  "College Football: Harvard",
-  "College Football: Lehigh",
-  "College Football: Stephen F. Austin"
+  "College Basketball: Wheaton College (MA)",
+  "College Basketball: York College (NY)"
  ]
 }
