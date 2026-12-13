@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:30:06.547087+00:00",
+ "updated": "2026-12-13T09:09:34.795787+00:00",
  "kalshi": {
   "KXNFLGAME": {
    "open_events": 30,
@@ -19,7 +19,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6200",
+      "last_price_dollars": "0.6100",
       "volume": null
      },
      {
@@ -40,7 +40,7 @@
    }
   },
   "KXNFLSPREAD": {
-   "open_events": 15,
+   "open_events": 17,
    "sample": {
     "event_ticker": "KXNFLSPREAD-26DEC13ATLCLE",
     "title": "Atlanta vs Cleveland: Spread",
@@ -52,12 +52,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0700",
-      "yes_ask_dollars": "0.0800",
+      "yes_bid_dollars": "0.0800",
+      "yes_ask_dollars": "0.0900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0600",
+      "last_price_dollars": "0.0800",
       "volume": null
      },
      {
@@ -71,7 +71,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1000",
+      "last_price_dollars": "0.1100",
       "volume": null
      },
      {
@@ -85,14 +85,14 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
+      "last_price_dollars": "0.1400",
       "volume": null
      }
     ]
    }
   },
   "KXNFLTOTAL": {
-   "open_events": 15,
+   "open_events": 17,
    "sample": {
     "event_ticker": "KXNFLTOTAL-26DEC13ATLCLE",
     "title": "Atlanta vs Cleveland: Total Points",
@@ -109,7 +109,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9500",
+      "last_price_dollars": "0.9600",
       "volume": null
      },
      {
@@ -118,12 +118,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9200",
+      "yes_bid_dollars": "0.9300",
       "yes_ask_dollars": "0.9400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9400",
+      "last_price_dollars": "0.9300",
       "volume": null
      },
      {
@@ -132,93 +132,349 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8800",
+      "yes_bid_dollars": "0.8900",
       "yes_ask_dollars": "0.9000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8700",
+      "last_price_dollars": "0.8900",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAFGAME": {
-   "open_events": 45,
+   "open_events": 42,
    "sample": {
-    "event_ticker": "KXNCAAFGAME-26DEC12PVSCST",
-    "title": "Prairie View A&M vs South Carolina St.",
+    "event_ticker": "KXNCAAFGAME-26DEC15KENNTLSA",
+    "title": "Kennesaw St. vs Tulsa",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFGAME-26DEC12PVSCST-SCST",
-      "yes_sub_title": "South Carolina St.",
+      "ticker": "KXNCAAFGAME-26DEC15KENNTLSA-TLSA",
+      "yes_sub_title": "Tulsa",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.4800",
-      "yes_ask_dollars": "0.5000",
+      "yes_bid_dollars": "0.6800",
+      "yes_ask_dollars": "0.6900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.5000",
+      "last_price_dollars": "0.6900",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFGAME-26DEC12PVSCST-PV",
-      "yes_sub_title": "Prairie View A&M",
+      "ticker": "KXNCAAFGAME-26DEC15KENNTLSA-KENN",
+      "yes_sub_title": "Kennesaw St.",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.5000",
-      "yes_ask_dollars": "0.5200",
+      "yes_bid_dollars": "0.3000",
+      "yes_ask_dollars": "0.3200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.4800",
+      "last_price_dollars": "0.3200",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAFSPREAD": {
-   "open_events": 14,
+   "open_events": 9,
    "sample": {
-    "event_ticker": "KXNCAAFSPREAD-26DEC12PVSCST",
-    "title": "Prairie View A&M vs South Carolina St.: Spread",
+    "event_ticker": "KXNCAAFSPREAD-26DEC15KENNTLSA",
+    "title": "Kennesaw St. vs Tulsa: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFSPREAD-26DEC12PVSCST-SCST35",
-      "yes_sub_title": "South Carolina St. wins by over 34.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC15KENNTLSA-TLSA28",
+      "yes_sub_title": "Tulsa wins by over 27.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.0500",
+      "yes_ask_dollars": "0.1000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.1700",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFSPREAD-26DEC12PVSCST-SCST31",
-      "yes_sub_title": "South Carolina St. wins by over 30.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC15KENNTLSA-TLSA25",
+      "yes_sub_title": "Tulsa wins by over 24.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0700",
+      "yes_ask_dollars": "0.1500",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.1700",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAFSPREAD-26DEC15KENNTLSA-TLSA24",
+      "yes_sub_title": "Tulsa wins by over 23.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.1100",
+      "yes_ask_dollars": "0.1500",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.1800",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAFTOTAL": {
+   "open_events": 9,
+   "sample": {
+    "event_ticker": "KXNCAAFTOTAL-26DEC15KENNTLSA",
+    "title": "Kennesaw St. vs Tulsa: Total Points",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAFTOTAL-26DEC15KENNTLSA-34",
+      "yes_sub_title": "Over 33.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.8700",
+      "yes_ask_dollars": "0.9400",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0000",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAFTOTAL-26DEC15KENNTLSA-37",
+      "yes_sub_title": "Over 36.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.8300",
+      "yes_ask_dollars": "0.8800",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.8400",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAFTOTAL-26DEC15KENNTLSA-40",
+      "yes_sub_title": "Over 39.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.7900",
+      "yes_ask_dollars": "0.8100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.8100",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAMBGAME": {
+   "open_events": 128,
+   "sample": {
+    "event_ticker": "KXNCAAMBGAME-26DEC13ALCNFGCU",
+    "title": "Alcorn St. vs Florida Gulf Coast",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAMBGAME-26DEC13ALCNFGCU-FGCU",
+      "yes_sub_title": "Florida Gulf Coast",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9500",
+      "yes_ask_dollars": "0.9700",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9700",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBGAME-26DEC13ALCNFGCU-ALCN",
+      "yes_sub_title": "Alcorn St.",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0400",
+      "yes_ask_dollars": "0.0500",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0500",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAMBSPREAD": {
+   "open_events": 28,
+   "sample": {
+    "event_ticker": "KXNCAAMBSPREAD-26DEC13ALCNFGCU",
+    "title": "Alcorn St. vs Florida Gulf Coast: Spread",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC13ALCNFGCU-FGCU43",
+      "yes_sub_title": "Florida Gulf Coast wins by over 42.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.0100",
-      "yes_ask_dollars": "0.0200",
+      "yes_ask_dollars": "0.0800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0000",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFSPREAD-26DEC12PVSCST-SCST27",
-      "yes_sub_title": "South Carolina St. wins by over 26.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC13ALCNFGCU-FGCU42",
+      "yes_sub_title": "Florida Gulf Coast wins by over 41.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0200",
+      "yes_ask_dollars": "0.0900",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0000",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC13ALCNFGCU-FGCU37",
+      "yes_sub_title": "Florida Gulf Coast wins by over 36.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0700",
+      "yes_ask_dollars": "0.1300",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0000",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAMBTOTAL": {
+   "open_events": 28,
+   "sample": {
+    "event_ticker": "KXNCAAMBTOTAL-26DEC13ALCNFGCU",
+    "title": "Alcorn St. vs Florida Gulf Coast: Point Total",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAMBTOTAL-26DEC13ALCNFGCU-129",
+      "yes_sub_title": "Over 128.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.8900",
+      "yes_ask_dollars": "0.9600",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0000",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBTOTAL-26DEC13ALCNFGCU-134",
+      "yes_sub_title": "Over 133.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.8400",
+      "yes_ask_dollars": "0.9000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0000",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBTOTAL-26DEC13ALCNFGCU-138",
+      "yes_sub_title": "Over 137.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.8000",
+      "yes_ask_dollars": "0.8500",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0000",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNBAGAME": {
+   "open_events": 34,
+   "sample": {
+    "event_ticker": "KXNBAGAME-26DEC13BOSBKN",
+    "title": "Boston vs Brooklyn",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNBAGAME-26DEC13BOSBKN-BOS",
+      "yes_sub_title": "Boston",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.7400",
+      "yes_ask_dollars": "0.7500",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.7500",
+      "volume": null
+     },
+     {
+      "ticker": "KXNBAGAME-26DEC13BOSBKN-BKN",
+      "yes_sub_title": "Brooklyn",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.2500",
+      "yes_ask_dollars": "0.2700",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.2600",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNBASPREAD": {
+   "open_events": 6,
+   "sample": {
+    "event_ticker": "KXNBASPREAD-26DEC13BOSBKN",
+    "title": "Boston vs Brooklyn: Spread",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNBASPREAD-26DEC13BOSBKN-BKN17",
+      "yes_sub_title": "Brooklyn wins by over 16.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -227,169 +483,55 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0200",
+      "last_price_dollars": "0.0000",
+      "volume": null
+     },
+     {
+      "ticker": "KXNBASPREAD-26DEC13BOSBKN-BKN15",
+      "yes_sub_title": "Brooklyn wins by over 14.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0300",
+      "yes_ask_dollars": "0.0600",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0500",
+      "volume": null
+     },
+     {
+      "ticker": "KXNBASPREAD-26DEC13BOSBKN-BKN13",
+      "yes_sub_title": "Brooklyn wins by over 12.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0600",
+      "yes_ask_dollars": "0.0700",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0000",
       "volume": null
      }
     ]
    }
   },
-  "KXNCAAFTOTAL": {
-   "open_events": 12,
+  "KXNBATOTAL": {
+   "open_events": 6,
    "sample": {
-    "event_ticker": "KXNCAAFTOTAL-26DEC12PVSCST",
-    "title": "Prairie View A&M vs South Carolina St.: Total Points",
+    "event_ticker": "KXNBATOTAL-26DEC13BOSBKN",
+    "title": "Boston vs Brooklyn: Total Points",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFTOTAL-26DEC12PVSCST-37",
-      "yes_sub_title": "Over 36.5 points",
+      "ticker": "KXNBATOTAL-26DEC13BOSBKN-183",
+      "yes_sub_title": "Over 182.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9900",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAFTOTAL-26DEC12PVSCST-41",
-      "yes_sub_title": "Over 40.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9900",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAFTOTAL-26DEC12PVSCST-45",
-      "yes_sub_title": "Over 44.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9900",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNCAAMBGAME": {
-   "open_events": 174,
-   "sample": {
-    "event_ticker": "KXNCAAMBGAME-26DEC12GTFLA",
-    "title": "Georgia Tech vs Florida",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBGAME-26DEC12GTFLA-FLA",
-      "yes_sub_title": "Florida",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9900",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBGAME-26DEC12GTFLA-GT",
-      "yes_sub_title": "Georgia Tech",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0100",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNCAAMBSPREAD": {
-   "open_events": 94,
-   "sample": {
-    "event_ticker": "KXNCAAMBSPREAD-26DEC12GTFLA",
-    "title": "Georgia Tech vs Florida: Spread",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC12GTFLA-FLA50",
-      "yes_sub_title": "Florida wins by over 49.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0600",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC12GTFLA-FLA49",
-      "yes_sub_title": "Florida wins by over 48.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0100",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC12GTFLA-FLA45",
-      "yes_sub_title": "Florida wins by over 44.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0200",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNCAAMBTOTAL": {
-   "open_events": 96,
-   "sample": {
-    "event_ticker": "KXNCAAMBTOTAL-26DEC12GTFLA",
-    "title": "Georgia Tech vs Florida: Point Total",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBTOTAL-26DEC12GTFLA-125",
-      "yes_sub_title": "Over 124.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.9600",
+      "yes_ask_dollars": "0.9700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -397,46 +539,74 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC12GTFLA-129",
-      "yes_sub_title": "Over 128.5 points",
+      "ticker": "KXNBATOTAL-26DEC13BOSBKN-185",
+      "yes_sub_title": "Over 184.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.9400",
+      "yes_ask_dollars": "0.9600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.9500",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC12GTFLA-133",
-      "yes_sub_title": "Over 132.5 points",
+      "ticker": "KXNBATOTAL-26DEC13BOSBKN-187",
+      "yes_sub_title": "Over 186.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.9300",
+      "yes_ask_dollars": "0.9400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.0000",
       "volume": null
      }
     ]
    }
   },
-  "KXNBAGAME": {
-   "open_events": 30,
+  "KXEPLGAME": {
+   "open_events": 26,
    "sample": {
-    "event_ticker": "KXNBAGAME-26DEC12MILMEM",
-    "title": "Milwaukee vs Memphis",
+    "event_ticker": "KXEPLGAME-26DEC13ARSBOU",
+    "title": "Arsenal vs Bournemouth",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBAGAME-26DEC12MILMEM-MIL",
-      "yes_sub_title": "Milwaukee",
+      "ticker": "KXEPLGAME-26DEC13ARSBOU-ARS",
+      "yes_sub_title": "Arsenal",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.5900",
+      "yes_ask_dollars": "0.6000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.6000",
+      "volume": null
+     },
+     {
+      "ticker": "KXEPLGAME-26DEC13ARSBOU-BOU",
+      "yes_sub_title": "Bournemouth",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.1700",
+      "yes_ask_dollars": "0.1800",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.1800",
+      "volume": null
+     },
+     {
+      "ticker": "KXEPLGAME-26DEC13ARSBOU-TIE",
+      "yes_sub_title": "Tie",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -447,62 +617,48 @@
       "last_price": null,
       "last_price_dollars": "0.2400",
       "volume": null
-     },
-     {
-      "ticker": "KXNBAGAME-26DEC12MILMEM-MEM",
-      "yes_sub_title": "Memphis",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.7600",
-      "yes_ask_dollars": "0.7700",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.7700",
-      "volume": null
      }
     ]
    }
   },
-  "KXNBASPREAD": {
-   "open_events": 8,
+  "KXEPLSPREAD": {
+   "open_events": 11,
    "sample": {
-    "event_ticker": "KXNBASPREAD-26DEC12MILMEM",
-    "title": "Milwaukee vs Memphis: Spread",
+    "event_ticker": "KXEPLSPREAD-26DEC13ARSBOU",
+    "title": "Arsenal vs Bournemouth: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBASPREAD-26DEC12MILMEM-MEM35",
-      "yes_sub_title": "Memphis wins by over 34.5 points",
+      "ticker": "KXEPLSPREAD-26DEC13ARSBOU-ARS3",
+      "yes_sub_title": "Arsenal wins by more than 2.5 goals",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0200",
-      "yes_ask_dollars": "0.0300",
+      "yes_bid_dollars": "0.1500",
+      "yes_ask_dollars": "0.1600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.1600",
       "volume": null
      },
      {
-      "ticker": "KXNBASPREAD-26DEC12MILMEM-MEM33",
-      "yes_sub_title": "Memphis wins by over 32.5 points",
+      "ticker": "KXEPLSPREAD-26DEC13ARSBOU-ARS2",
+      "yes_sub_title": "Arsenal wins by more than 1.5 goals",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0300",
-      "yes_ask_dollars": "0.0400",
+      "yes_bid_dollars": "0.3300",
+      "yes_ask_dollars": "0.3400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0500",
+      "last_price_dollars": "0.3400",
       "volume": null
      },
      {
-      "ticker": "KXNBASPREAD-26DEC12MILMEM-MEM31",
-      "yes_sub_title": "Memphis wins by over 30.5 points",
+      "ticker": "KXEPLSPREAD-26DEC13ARSBOU-BOU2",
+      "yes_sub_title": "Bournemouth wins by more than 1.5 goals",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -511,22 +667,22 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0500",
+      "last_price_dollars": "0.0600",
       "volume": null
      }
     ]
    }
   },
-  "KXNBATOTAL": {
-   "open_events": 8,
+  "KXEPLTOTAL": {
+   "open_events": 11,
    "sample": {
-    "event_ticker": "KXNBATOTAL-26DEC12MILMEM",
-    "title": "Milwaukee vs Memphis: Total Points",
+    "event_ticker": "KXEPLTOTAL-26DEC13ARSBOU",
+    "title": "Arsenal vs Bournemouth: Total Goals",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBATOTAL-26DEC12MILMEM-200",
-      "yes_sub_title": "Over 199.5 points",
+      "ticker": "KXEPLTOTAL-26DEC13ARSBOU-1",
+      "yes_sub_title": "Over 0.5 goals scored",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -539,187 +695,31 @@
       "volume": null
      },
      {
-      "ticker": "KXNBATOTAL-26DEC12MILMEM-202",
-      "yes_sub_title": "Over 201.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9200",
-      "yes_ask_dollars": "0.9300",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9300",
-      "volume": null
-     },
-     {
-      "ticker": "KXNBATOTAL-26DEC12MILMEM-204",
-      "yes_sub_title": "Over 203.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9000",
-      "yes_ask_dollars": "0.9100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9100",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXEPLGAME": {
-   "open_events": 24,
-   "sample": {
-    "event_ticker": "KXEPLGAME-26DEC12MCICFC",
-    "title": "Manchester City vs Chelsea",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXEPLGAME-26DEC12MCICFC-MCI",
-      "yes_sub_title": "Manchester City",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.2700",
-      "yes_ask_dollars": "0.2800",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.2800",
-      "volume": null
-     },
-     {
-      "ticker": "KXEPLGAME-26DEC12MCICFC-CFC",
-      "yes_sub_title": "Chelsea",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.4300",
-      "yes_ask_dollars": "0.4400",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.4400",
-      "volume": null
-     },
-     {
-      "ticker": "KXEPLGAME-26DEC12MCICFC-TIE",
-      "yes_sub_title": "Tie",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.2900",
-      "yes_ask_dollars": "0.3000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.3000",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXEPLSPREAD": {
-   "open_events": 12,
-   "sample": {
-    "event_ticker": "KXEPLSPREAD-26DEC12MCICFC",
-    "title": "Manchester City vs Chelsea: Spread",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXEPLSPREAD-26DEC12MCICFC-MCI3",
-      "yes_sub_title": "Manchester City wins by more than 2.5 goals",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0200",
-      "yes_ask_dollars": "0.0300",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0200",
-      "volume": null
-     },
-     {
-      "ticker": "KXEPLSPREAD-26DEC12MCICFC-MCI2",
-      "yes_sub_title": "Manchester City wins by more than 1.5 goals",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0800",
-      "yes_ask_dollars": "0.0900",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0900",
-      "volume": null
-     },
-     {
-      "ticker": "KXEPLSPREAD-26DEC12MCICFC-CFC2",
-      "yes_sub_title": "Chelsea wins by more than 1.5 goals",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.1500",
-      "yes_ask_dollars": "0.1600",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.1600",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXEPLTOTAL": {
-   "open_events": 12,
-   "sample": {
-    "event_ticker": "KXEPLTOTAL-26DEC12MCICFC",
-    "title": "Manchester City vs Chelsea: Total Goals",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXEPLTOTAL-26DEC12MCICFC-1",
-      "yes_sub_title": "Over 0.5 goals scored",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9900",
-      "volume": null
-     },
-     {
-      "ticker": "KXEPLTOTAL-26DEC12MCICFC-2",
+      "ticker": "KXEPLTOTAL-26DEC13ARSBOU-2",
       "yes_sub_title": "Over 1.5 goals scored",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8500",
-      "yes_ask_dollars": "0.8700",
+      "yes_bid_dollars": "0.7700",
+      "yes_ask_dollars": "0.7800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8500",
+      "last_price_dollars": "0.7800",
       "volume": null
      },
      {
-      "ticker": "KXEPLTOTAL-26DEC12MCICFC-3",
+      "ticker": "KXEPLTOTAL-26DEC13ARSBOU-3",
       "yes_sub_title": "Over 2.5 goals scored",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.5600",
-      "yes_ask_dollars": "0.5700",
+      "yes_bid_dollars": "0.5300",
+      "yes_ask_dollars": "0.5400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.5700",
+      "last_price_dollars": "0.5400",
       "volume": null
      }
     ]
@@ -730,7 +730,7 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261208-20261212",
+    "dates": "20261208-20261213",
     "limit": "1000"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
@@ -738,23 +738,23 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261208-20261212"
+    "dates": "20261208-20261213"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
   }
  ],
  "espn_style": "day",
  "kickoff_times": {
-  "NFL": 17,
-  "College Football": 10,
-  "College Basketball": 400,
-  "NBA": 57,
+  "NFL": 29,
+  "College Football": 45,
+  "College Basketball": 335,
+  "NBA": 59,
   "Premier League": 15
  },
  "skipped": {
   "games_no_teams": 0,
-  "stale_or_wide": 703,
-  "started": 15
+  "stale_or_wide": 428,
+  "started": 0
  },
  "unmatched_teams": [
   "College Basketball: Bryan College",
