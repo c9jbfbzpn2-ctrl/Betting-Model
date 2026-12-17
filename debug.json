@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:57:13.040505+00:00",
+ "updated": "2026-12-17T22:14:18.915884+00:00",
  "kalshi": {
   "KXNFLGAME": {
    "open_events": 32,
@@ -14,12 +14,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1600",
-      "yes_ask_dollars": "0.1700",
+      "yes_bid_dollars": "0.1800",
+      "yes_ask_dollars": "0.1900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1700",
+      "last_price_dollars": "0.1900",
       "volume": null
      },
      {
@@ -28,12 +28,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8300",
-      "yes_ask_dollars": "0.8400",
+      "yes_bid_dollars": "0.8100",
+      "yes_ask_dollars": "0.8200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8400",
+      "last_price_dollars": "0.8200",
       "volume": null
      }
     ]
@@ -52,8 +52,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0800",
-      "yes_ask_dollars": "0.0900",
+      "yes_bid_dollars": "0.0700",
+      "yes_ask_dollars": "0.0800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -71,7 +71,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1300",
+      "last_price_dollars": "0.1200",
       "volume": null
      },
      {
@@ -80,12 +80,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1900",
-      "yes_ask_dollars": "0.2000",
+      "yes_bid_dollars": "0.1700",
+      "yes_ask_dollars": "0.1800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2000",
+      "last_price_dollars": "0.1700",
       "volume": null
      }
     ]
@@ -109,7 +109,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9700",
+      "last_price_dollars": "0.9900",
       "volume": null
      },
      {
@@ -123,7 +123,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9600",
+      "last_price_dollars": "0.9700",
       "volume": null
      },
      {
@@ -133,11 +133,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.9300",
-      "yes_ask_dollars": "0.9500",
+      "yes_ask_dollars": "0.9400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9500",
+      "last_price_dollars": "0.9300",
       "volume": null
      }
     ]
@@ -182,7 +182,7 @@
    }
   },
   "KXNCAAFSPREAD": {
-   "open_events": 17,
+   "open_events": 18,
    "sample": {
     "event_ticker": "KXNCAAFSPREAD-26DEC18CONNFAU",
     "title": "UConn vs Florida Atlantic: Spread",
@@ -194,8 +194,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1100",
-      "yes_ask_dollars": "0.1300",
+      "yes_bid_dollars": "0.1000",
+      "yes_ask_dollars": "0.1200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -208,8 +208,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1400",
-      "yes_ask_dollars": "0.1500",
+      "yes_bid_dollars": "0.1200",
+      "yes_ask_dollars": "0.1400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -223,7 +223,7 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.1500",
-      "yes_ask_dollars": "0.1800",
+      "yes_ask_dollars": "0.1700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -234,7 +234,7 @@
    }
   },
   "KXNCAAFTOTAL": {
-   "open_events": 17,
+   "open_events": 18,
    "sample": {
     "event_ticker": "KXNCAAFTOTAL-26DEC18CONNFAU",
     "title": "UConn vs Florida Atlantic: Total Points",
@@ -246,8 +246,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9100",
-      "yes_ask_dollars": "0.9200",
+      "yes_bid_dollars": "0.9200",
+      "yes_ask_dollars": "0.9400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -260,12 +260,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8800",
-      "yes_ask_dollars": "0.9000",
+      "yes_bid_dollars": "0.8900",
+      "yes_ask_dollars": "0.9100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8800",
+      "last_price_dollars": "0.9000",
       "volume": null
      },
      {
@@ -274,8 +274,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8300",
-      "yes_ask_dollars": "0.8500",
+      "yes_bid_dollars": "0.8600",
+      "yes_ask_dollars": "0.8700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -286,142 +286,142 @@
    }
   },
   "KXNCAAMBGAME": {
-   "open_events": 171,
+   "open_events": 190,
    "sample": {
-    "event_ticker": "KXNCAAMBGAME-26DEC17JUDSIUIN",
-    "title": "Judson vs IU Indy",
+    "event_ticker": "KXNCAAMBGAME-26DEC17ILSTMURR",
+    "title": "Illinois St. vs Murray St.",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBGAME-26DEC17JUDSIUIN-IUIN",
-      "yes_sub_title": "IU Indy",
+      "ticker": "KXNCAAMBGAME-26DEC17ILSTMURR-MURR",
+      "yes_sub_title": "Murray St.",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.7800",
+      "yes_ask_dollars": "0.7900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.7900",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBGAME-26DEC17JUDSIUIN-JUDS",
-      "yes_sub_title": "Judson",
+      "ticker": "KXNCAAMBGAME-26DEC17ILSTMURR-ILST",
+      "yes_sub_title": "Illinois St.",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.2100",
+      "yes_ask_dollars": "0.2200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.2200",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBSPREAD": {
-   "open_events": 17,
+   "open_events": 38,
    "sample": {
-    "event_ticker": "KXNCAAMBSPREAD-26DEC17JUDSIUIN",
-    "title": "Judson vs IU Indy: Spread",
+    "event_ticker": "KXNCAAMBSPREAD-26DEC17ILSTMURR",
+    "title": "Illinois St. vs Murray St.: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC17JUDSIUIN-IUIN46",
-      "yes_sub_title": "IU Indy wins by over 45.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC17ILSTMURR-MURR32",
+      "yes_sub_title": "Murray St. wins by over 31.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.3300",
-      "yes_ask_dollars": "0.3900",
+      "yes_bid_dollars": "0.0200",
+      "yes_ask_dollars": "0.0400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.4000",
+      "last_price_dollars": "0.0300",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC17JUDSIUIN-IUIN41",
-      "yes_sub_title": "IU Indy wins by over 40.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC17ILSTMURR-MURR27",
+      "yes_sub_title": "Murray St. wins by over 26.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.5700",
-      "yes_ask_dollars": "0.6200",
+      "yes_bid_dollars": "0.0600",
+      "yes_ask_dollars": "0.0700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6000",
+      "last_price_dollars": "0.0600",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC17JUDSIUIN-IUIN36",
-      "yes_sub_title": "IU Indy wins by over 35.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC17ILSTMURR-MURR22",
+      "yes_sub_title": "Murray St. wins by over 21.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.5700",
-      "yes_ask_dollars": "0.7200",
+      "yes_bid_dollars": "0.1200",
+      "yes_ask_dollars": "0.1400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6300",
+      "last_price_dollars": "0.1300",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBTOTAL": {
-   "open_events": 18,
+   "open_events": 39,
    "sample": {
-    "event_ticker": "KXNCAAMBTOTAL-26DEC17JUDSIUIN",
-    "title": "Judson vs IU Indy: Point Total",
+    "event_ticker": "KXNCAAMBTOTAL-26DEC17ILSTMURR",
+    "title": "Illinois St. vs Murray St.: Point Total",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC17JUDSIUIN-129",
-      "yes_sub_title": "Over 128.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC17ILSTMURR-127",
+      "yes_sub_title": "Over 126.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6700",
-      "yes_ask_dollars": "0.8600",
+      "yes_bid_dollars": "0.9400",
+      "yes_ask_dollars": "0.9600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8600",
+      "last_price_dollars": "0.9600",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC17JUDSIUIN-134",
-      "yes_sub_title": "Over 133.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC17ILSTMURR-132",
+      "yes_sub_title": "Over 131.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6900",
-      "yes_ask_dollars": "0.8900",
+      "yes_bid_dollars": "0.9000",
+      "yes_ask_dollars": "0.9300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
+      "last_price_dollars": "0.9300",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC17JUDSIUIN-138",
-      "yes_sub_title": "Over 137.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC17ILSTMURR-136",
+      "yes_sub_title": "Over 135.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6800",
-      "yes_ask_dollars": "0.8600",
+      "yes_bid_dollars": "0.8600",
+      "yes_ask_dollars": "0.8800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
+      "last_price_dollars": "0.8700",
       "volume": null
      }
     ]
@@ -466,7 +466,7 @@
    }
   },
   "KXNBASPREAD": {
-   "open_events": 3,
+   "open_events": 8,
    "sample": {
     "event_ticker": "KXNBASPREAD-26DEC17DALPHI",
     "title": "Dallas vs Philadelphia: Spread",
@@ -478,8 +478,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0400",
-      "yes_ask_dollars": "0.0500",
+      "yes_bid_dollars": "0.0300",
+      "yes_ask_dollars": "0.0400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -492,12 +492,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0400",
-      "yes_ask_dollars": "0.0700",
+      "yes_bid_dollars": "0.0500",
+      "yes_ask_dollars": "0.0600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0500",
+      "last_price_dollars": "0.0600",
       "volume": null
      },
      {
@@ -511,14 +511,14 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0500",
+      "last_price_dollars": "0.0800",
       "volume": null
      }
     ]
    }
   },
   "KXNBATOTAL": {
-   "open_events": 3,
+   "open_events": 8,
    "sample": {
     "event_ticker": "KXNBATOTAL-26DEC17DALPHI",
     "title": "Dallas vs Philadelphia: Total Points",
@@ -531,11 +531,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.9500",
-      "yes_ask_dollars": "0.9700",
+      "yes_ask_dollars": "0.9600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9400",
+      "last_price_dollars": "0.9500",
       "volume": null
      },
      {
@@ -549,7 +549,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9600",
+      "last_price_dollars": "0.9500",
       "volume": null
      },
      {
@@ -597,7 +597,7 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.2500",
-      "yes_ask_dollars": "0.2600",
+      "yes_ask_dollars": "0.2700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -615,7 +615,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2600",
+      "last_price_dollars": "0.2500",
       "volume": null
      }
     ]
@@ -753,14 +753,15 @@
  },
  "skipped": {
   "games_no_teams": 0,
-  "stale_or_wide": 423,
+  "stale_or_wide": 463,
   "started": 0
  },
  "unmatched_teams": [
   "College Basketball: Champion Christian College",
-  "College Basketball: Judson",
+  "College Basketball: College of the Ozarks",
   "College Basketball: NC St.",
   "College Basketball: New Orleans",
+  "College Basketball: USC Upstate",
   "College Basketball: University at Albany",
   "College Football: Jacksonville St.",
   "College Football: Stephen F. Austin"
