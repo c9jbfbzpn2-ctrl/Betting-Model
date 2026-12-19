@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:10:59.520924+00:00",
+ "updated": "2026-12-19T21:27:58.912982+00:00",
  "kalshi": {
   "KXNFLGAME": {
    "open_events": 31,
@@ -14,12 +14,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1500",
-      "yes_ask_dollars": "0.1600",
+      "yes_bid_dollars": "0.1600",
+      "yes_ask_dollars": "0.1700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1600",
+      "last_price_dollars": "0.1700",
       "volume": null
      },
      {
@@ -28,12 +28,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8400",
-      "yes_ask_dollars": "0.8500",
+      "yes_bid_dollars": "0.8300",
+      "yes_ask_dollars": "0.8400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8500",
+      "last_price_dollars": "0.8300",
       "volume": null
      }
     ]
@@ -52,8 +52,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1000",
-      "yes_ask_dollars": "0.1100",
+      "yes_bid_dollars": "0.1100",
+      "yes_ask_dollars": "0.1200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -109,7 +109,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9600",
+      "last_price_dollars": "0.9700",
       "volume": null
      },
      {
@@ -119,11 +119,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.9300",
-      "yes_ask_dollars": "0.9400",
+      "yes_ask_dollars": "0.9500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9300",
+      "last_price_dollars": "0.9500",
       "volume": null
      },
      {
@@ -132,8 +132,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8800",
-      "yes_ask_dollars": "0.8900",
+      "yes_bid_dollars": "0.8900",
+      "yes_ask_dollars": "0.9100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -144,265 +144,19 @@
    }
   },
   "KXNCAAFGAME": {
-   "open_events": 37,
+   "open_events": 36,
    "sample": {
-    "event_ticker": "KXNCAAFGAME-26DEC19IOWATENN",
-    "title": "Iowa vs Tennessee",
+    "event_ticker": "KXNCAAFGAME-26DEC19BSUTEX",
+    "title": "Boise St. vs Texas",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFGAME-26DEC19IOWATENN-TENN",
-      "yes_sub_title": "Tennessee",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.6300",
-      "yes_ask_dollars": "0.6400",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.6400",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAFGAME-26DEC19IOWATENN-IOWA",
-      "yes_sub_title": "Iowa",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.3600",
-      "yes_ask_dollars": "0.3700",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.3700",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNCAAFSPREAD": {
-   "open_events": 17,
-   "sample": {
-    "event_ticker": "KXNCAAFSPREAD-26DEC19IOWATENN",
-    "title": "Iowa vs Tennessee: Spread",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAFSPREAD-26DEC19IOWATENN-TENN21",
-      "yes_sub_title": "Tennessee wins by over 20.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.1100",
-      "yes_ask_dollars": "0.1200",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.1100",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAFSPREAD-26DEC19IOWATENN-TENN18",
-      "yes_sub_title": "Tennessee wins by over 17.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.1500",
-      "yes_ask_dollars": "0.1600",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.1600",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAFSPREAD-26DEC19IOWATENN-TENN17",
-      "yes_sub_title": "Tennessee wins by over 16.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.1800",
-      "yes_ask_dollars": "0.1900",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.1900",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNCAAFTOTAL": {
-   "open_events": 17,
-   "sample": {
-    "event_ticker": "KXNCAAFTOTAL-26DEC19IOWATENN",
-    "title": "Iowa vs Tennessee: Total Points",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAFTOTAL-26DEC19IOWATENN-17",
-      "yes_sub_title": "Over 16.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9500",
-      "yes_ask_dollars": "0.9600",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9600",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAFTOTAL-26DEC19IOWATENN-20",
-      "yes_sub_title": "Over 19.5 points",
+      "ticker": "KXNCAAFGAME-26DEC19BSUTEX-TEX",
+      "yes_sub_title": "Texas",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.9200",
-      "yes_ask_dollars": "0.9400",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9400",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAFTOTAL-26DEC19IOWATENN-23",
-      "yes_sub_title": "Over 22.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.8900",
-      "yes_ask_dollars": "0.9000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9000",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNCAAMBGAME": {
-   "open_events": 258,
-   "sample": {
-    "event_ticker": "KXNCAAMBGAME-26DEC19HALLGTWN",
-    "title": "Seton Hall vs Georgetown",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBGAME-26DEC19HALLGTWN-GTWN",
-      "yes_sub_title": "Georgetown",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.6200",
-      "yes_ask_dollars": "0.6300",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.6300",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBGAME-26DEC19HALLGTWN-HALL",
-      "yes_sub_title": "Seton Hall",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.3700",
-      "yes_ask_dollars": "0.3800",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.3800",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNCAAMBSPREAD": {
-   "open_events": 85,
-   "sample": {
-    "event_ticker": "KXNCAAMBSPREAD-26DEC19CHSSDAK",
-    "title": "Chicago St. vs South Dakota: Spread",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC19CHSSDAK-SDAK33",
-      "yes_sub_title": "South Dakota wins by over 32.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0300",
-      "yes_ask_dollars": "0.0900",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0000",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC19CHSSDAK-SDAK28",
-      "yes_sub_title": "South Dakota wins by over 27.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0600",
-      "yes_ask_dollars": "0.1400",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0000",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC19CHSSDAK-SDAK23",
-      "yes_sub_title": "South Dakota wins by over 22.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.1200",
-      "yes_ask_dollars": "0.2000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0000",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNCAAMBTOTAL": {
-   "open_events": 86,
-   "sample": {
-    "event_ticker": "KXNCAAMBTOTAL-26DEC19CHSSDAK",
-    "title": "Chicago St. vs South Dakota: Point Total",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBTOTAL-26DEC19CHSSDAK-116",
-      "yes_sub_title": "Over 115.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.8100",
-      "yes_ask_dollars": "0.9900",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0000",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBTOTAL-26DEC19CHSSDAK-118",
-      "yes_sub_title": "Over 117.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.8300",
       "yes_ask_dollars": "0.9300",
       "no_bid": null,
       "no_ask": null,
@@ -411,17 +165,263 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC19CHSSDAK-123",
-      "yes_sub_title": "Over 122.5 points",
+      "ticker": "KXNCAAFGAME-26DEC19BSUTEX-BSU",
+      "yes_sub_title": "Boise St.",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0700",
+      "yes_ask_dollars": "0.0800",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0800",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAFSPREAD": {
+   "open_events": 18,
+   "sample": {
+    "event_ticker": "KXNCAAFSPREAD-26DEC19BSUTEX",
+    "title": "Boise St. vs Texas: Spread",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAFSPREAD-26DEC19BSUTEX-TEX42",
+      "yes_sub_title": "Texas wins by over 41.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0500",
+      "yes_ask_dollars": "0.0600",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0500",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAFSPREAD-26DEC19BSUTEX-TEX39",
+      "yes_sub_title": "Texas wins by over 38.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0700",
+      "yes_ask_dollars": "0.0800",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0800",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAFSPREAD-26DEC19BSUTEX-TEX36",
+      "yes_sub_title": "Texas wins by over 35.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.1100",
+      "yes_ask_dollars": "0.1200",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.1200",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAFTOTAL": {
+   "open_events": 18,
+   "sample": {
+    "event_ticker": "KXNCAAFTOTAL-26DEC19BSUTEX",
+    "title": "Boise St. vs Texas: Total Points",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAFTOTAL-26DEC19BSUTEX-32",
+      "yes_sub_title": "Over 31.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.8600",
+      "yes_ask_dollars": "0.8700",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.8600",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAFTOTAL-26DEC19BSUTEX-35",
+      "yes_sub_title": "Over 34.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.8000",
-      "yes_ask_dollars": "0.8600",
+      "yes_ask_dollars": "0.8100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9200",
+      "last_price_dollars": "0.8000",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAFTOTAL-26DEC19BSUTEX-38",
+      "yes_sub_title": "Over 37.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.7400",
+      "yes_ask_dollars": "0.7500",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.7800",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAMBGAME": {
+   "open_events": 236,
+   "sample": {
+    "event_ticker": "KXNCAAMBGAME-26DEC19TXSOTXST",
+    "title": "Texas Southern vs Texas St.",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAMBGAME-26DEC19TXSOTXST-TXST",
+      "yes_sub_title": "Texas St.",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9900",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBGAME-26DEC19TXSOTXST-TXSO",
+      "yes_sub_title": "Texas Southern",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAMBSPREAD": {
+   "open_events": 74,
+   "sample": {
+    "event_ticker": "KXNCAAMBSPREAD-26DEC19TXSOTXST",
+    "title": "Texas Southern vs Texas St.: Spread",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC19TXSOTXST-TXST66",
+      "yes_sub_title": "Texas St. wins by over 65.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC19TXSOTXST-TXST61",
+      "yes_sub_title": "Texas St. wins by over 60.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC19TXSOTXST-TXST56",
+      "yes_sub_title": "Texas St. wins by over 55.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAMBTOTAL": {
+   "open_events": 81,
+   "sample": {
+    "event_ticker": "KXNCAAMBTOTAL-26DEC19TXSOTXST",
+    "title": "Texas Southern vs Texas St.: Point Total",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAMBTOTAL-26DEC19TXSOTXST-123",
+      "yes_sub_title": "Over 122.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9900",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBTOTAL-26DEC19TXSOTXST-128",
+      "yes_sub_title": "Over 127.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9900",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBTOTAL-26DEC19TXSOTXST-129",
+      "yes_sub_title": "Over 128.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9900",
       "volume": null
      }
     ]
@@ -440,12 +440,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6300",
-      "yes_ask_dollars": "0.6400",
+      "yes_bid_dollars": "0.6000",
+      "yes_ask_dollars": "0.6100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6300",
+      "last_price_dollars": "0.6100",
       "volume": null
      },
      {
@@ -454,12 +454,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.3600",
-      "yes_ask_dollars": "0.3700",
+      "yes_bid_dollars": "0.3900",
+      "yes_ask_dollars": "0.4000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.3700",
+      "last_price_dollars": "0.4000",
       "volume": null
      }
     ]
@@ -493,7 +493,7 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.0300",
-      "yes_ask_dollars": "0.0400",
+      "yes_ask_dollars": "0.0500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -506,7 +506,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0300",
+      "yes_bid_dollars": "0.0400",
       "yes_ask_dollars": "0.0600",
       "no_bid": null,
       "no_ask": null,
@@ -530,6 +530,20 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
+      "yes_bid_dollars": "0.9600",
+      "yes_ask_dollars": "0.9800",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9700",
+      "volume": null
+     },
+     {
+      "ticker": "KXNBATOTAL-26DEC19PORCHA-184",
+      "yes_sub_title": "Over 183.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
       "yes_bid_dollars": "0.9500",
       "yes_ask_dollars": "0.9700",
       "no_bid": null,
@@ -539,8 +553,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNBATOTAL-26DEC19PORCHA-184",
-      "yes_sub_title": "Over 183.5 points",
+      "ticker": "KXNBATOTAL-26DEC19PORCHA-186",
+      "yes_sub_title": "Over 185.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -549,116 +563,36 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9400",
-      "volume": null
-     },
-     {
-      "ticker": "KXNBATOTAL-26DEC19PORCHA-186",
-      "yes_sub_title": "Over 185.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9300",
-      "yes_ask_dollars": "0.9500",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9400",
+      "last_price_dollars": "0.9500",
       "volume": null
      }
     ]
    }
   },
   "KXEPLGAME": {
-   "open_events": 34,
+   "open_events": 33,
    "sample": {
-    "event_ticker": "KXEPLGAME-26DEC19LFCTOT",
-    "title": "Liverpool vs Tottenham",
+    "event_ticker": "KXEPLGAME-26DEC20BRIIPS",
+    "title": "Brighton vs Ipswich Town",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXEPLGAME-26DEC19LFCTOT-LFC",
-      "yes_sub_title": "Liverpool",
+      "ticker": "KXEPLGAME-26DEC20BRIIPS-BRI",
+      "yes_sub_title": "Brighton",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.5000",
-      "yes_ask_dollars": "0.5100",
+      "yes_bid_dollars": "0.7300",
+      "yes_ask_dollars": "0.7400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.5100",
+      "last_price_dollars": "0.7400",
       "volume": null
      },
      {
-      "ticker": "KXEPLGAME-26DEC19LFCTOT-TOT",
-      "yes_sub_title": "Tottenham",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.2400",
-      "yes_ask_dollars": "0.2500",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.2500",
-      "volume": null
-     },
-     {
-      "ticker": "KXEPLGAME-26DEC19LFCTOT-TIE",
-      "yes_sub_title": "Tie",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.2400",
-      "yes_ask_dollars": "0.2500",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.2500",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXEPLSPREAD": {
-   "open_events": 11,
-   "sample": {
-    "event_ticker": "KXEPLSPREAD-26DEC19LFCTOT",
-    "title": "Liverpool vs Tottenham: Spread",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXEPLSPREAD-26DEC19LFCTOT-LFC3",
-      "yes_sub_title": "Liverpool wins by more than 2.5 goals",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.1300",
-      "yes_ask_dollars": "0.1400",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.1400",
-      "volume": null
-     },
-     {
-      "ticker": "KXEPLSPREAD-26DEC19LFCTOT-LFC2",
-      "yes_sub_title": "Liverpool wins by more than 1.5 goals",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.3000",
-      "yes_ask_dollars": "0.3100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.3100",
-      "volume": null
-     },
-     {
-      "ticker": "KXEPLSPREAD-26DEC19LFCTOT-TOT2",
-      "yes_sub_title": "Tottenham wins by more than 1.5 goals",
+      "ticker": "KXEPLGAME-26DEC20BRIIPS-IPS",
+      "yes_sub_title": "Ipswich Town",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -667,59 +601,125 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1100",
+      "last_price_dollars": "0.1000",
+      "volume": null
+     },
+     {
+      "ticker": "KXEPLGAME-26DEC20BRIIPS-TIE",
+      "yes_sub_title": "Tie",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.1600",
+      "yes_ask_dollars": "0.1700",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.1700",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXEPLSPREAD": {
+   "open_events": 12,
+   "sample": {
+    "event_ticker": "KXEPLSPREAD-26DEC20BRIIPS",
+    "title": "Brighton vs Ipswich Town: Spread",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXEPLSPREAD-26DEC20BRIIPS-BRI4",
+      "yes_sub_title": "Brighton wins by more than 3.5 goals",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.1300",
+      "yes_ask_dollars": "0.1400",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.1500",
+      "volume": null
+     },
+     {
+      "ticker": "KXEPLSPREAD-26DEC20BRIIPS-BRI3",
+      "yes_sub_title": "Brighton wins by more than 2.5 goals",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.2800",
+      "yes_ask_dollars": "0.2900",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.2900",
+      "volume": null
+     },
+     {
+      "ticker": "KXEPLSPREAD-26DEC20BRIIPS-BRI2",
+      "yes_sub_title": "Brighton wins by more than 1.5 goals",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.4900",
+      "yes_ask_dollars": "0.5000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.5000",
       "volume": null
      }
     ]
    }
   },
   "KXEPLTOTAL": {
-   "open_events": 11,
+   "open_events": 12,
    "sample": {
-    "event_ticker": "KXEPLTOTAL-26DEC19LFCTOT",
-    "title": "Liverpool vs Tottenham: Total Goals",
+    "event_ticker": "KXEPLTOTAL-26DEC20BRIIPS",
+    "title": "Brighton vs Ipswich Town: Total Goals",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXEPLTOTAL-26DEC19LFCTOT-1",
+      "ticker": "KXEPLTOTAL-26DEC20BRIIPS-1",
       "yes_sub_title": "Over 0.5 goals scored",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9600",
+      "yes_bid_dollars": "0.9500",
       "yes_ask_dollars": "0.9700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9700",
+      "last_price_dollars": "0.0000",
       "volume": null
      },
      {
-      "ticker": "KXEPLTOTAL-26DEC19LFCTOT-2",
+      "ticker": "KXEPLTOTAL-26DEC20BRIIPS-2",
       "yes_sub_title": "Over 1.5 goals scored",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8600",
-      "yes_ask_dollars": "0.8700",
+      "yes_bid_dollars": "0.8300",
+      "yes_ask_dollars": "0.8400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8700",
+      "last_price_dollars": "0.8300",
       "volume": null
      },
      {
-      "ticker": "KXEPLTOTAL-26DEC19LFCTOT-3",
+      "ticker": "KXEPLTOTAL-26DEC20BRIIPS-3",
       "yes_sub_title": "Over 2.5 goals scored",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6700",
-      "yes_ask_dollars": "0.6800",
+      "yes_bid_dollars": "0.6200",
+      "yes_ask_dollars": "0.6300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6800",
+      "last_price_dollars": "0.0000",
       "volume": null
      }
     ]
@@ -753,8 +753,8 @@
  },
  "skipped": {
   "games_no_teams": 0,
-  "stale_or_wide": 806,
-  "started": 6
+  "stale_or_wide": 1449,
+  "started": 21
  },
  "unmatched_teams": [
   "College Basketball: College of the Ozarks",
