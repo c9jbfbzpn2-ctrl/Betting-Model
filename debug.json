@@ -1,143 +1,143 @@
 {
- "updated": "2026-12-20T19:23:30.844587+00:00",
+ "updated": "2026-12-21T00:29:16.033675+00:00",
  "kalshi": {
   "KXNFLGAME": {
-   "open_events": 29,
+   "open_events": 18,
    "sample": {
-    "event_ticker": "KXNFLGAME-26DEC20ATLWAS",
-    "title": "Atlanta vs Washington",
+    "event_ticker": "KXNFLGAME-26DEC20DETMIN",
+    "title": "Detroit vs Minnesota",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNFLGAME-26DEC20ATLWAS-WAS",
-      "yes_sub_title": "Washington",
+      "ticker": "KXNFLGAME-26DEC20DETMIN-MIN",
+      "yes_sub_title": "Minnesota",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8900",
-      "yes_ask_dollars": "0.9000",
+      "yes_bid_dollars": "0.6400",
+      "yes_ask_dollars": "0.6500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8900",
+      "last_price_dollars": "0.6500",
       "volume": null
      },
      {
-      "ticker": "KXNFLGAME-26DEC20ATLWAS-ATL",
-      "yes_sub_title": "Atlanta",
+      "ticker": "KXNFLGAME-26DEC20DETMIN-DET",
+      "yes_sub_title": "Detroit",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1000",
-      "yes_ask_dollars": "0.1100",
+      "yes_bid_dollars": "0.3500",
+      "yes_ask_dollars": "0.3600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1100",
+      "last_price_dollars": "0.3600",
       "volume": null
      }
     ]
    }
   },
   "KXNFLSPREAD": {
-   "open_events": 19,
+   "open_events": 9,
    "sample": {
-    "event_ticker": "KXNFLSPREAD-26DEC20ATLWAS",
-    "title": "Atlanta vs Washington: Spread",
+    "event_ticker": "KXNFLSPREAD-26DEC20DENLV",
+    "title": "Denver vs Las Vegas: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNFLSPREAD-26DEC20ATLWAS-WAS21",
-      "yes_sub_title": "Washington wins by over 20.5 points",
+      "ticker": "KXNFLSPREAD-26DEC20DENLV-DEN21",
+      "yes_sub_title": "Denver wins by over 20.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1500",
-      "yes_ask_dollars": "0.1600",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1600",
+      "last_price_dollars": "0.0100",
       "volume": null
      },
      {
-      "ticker": "KXNFLSPREAD-26DEC20ATLWAS-WAS18",
-      "yes_sub_title": "Washington wins by over 17.5 points",
+      "ticker": "KXNFLSPREAD-26DEC20DENLV-DEN18",
+      "yes_sub_title": "Denver wins by over 17.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.2000",
-      "yes_ask_dollars": "0.2100",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2100",
+      "last_price_dollars": "0.0100",
       "volume": null
      },
      {
-      "ticker": "KXNFLSPREAD-26DEC20ATLWAS-WAS17",
-      "yes_sub_title": "Washington wins by over 16.5 points",
+      "ticker": "KXNFLSPREAD-26DEC20DENLV-DEN17",
+      "yes_sub_title": "Denver wins by over 16.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.2600",
-      "yes_ask_dollars": "0.2700",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2700",
+      "last_price_dollars": "0.0100",
       "volume": null
      }
     ]
    }
   },
   "KXNFLTOTAL": {
-   "open_events": 19,
+   "open_events": 8,
    "sample": {
-    "event_ticker": "KXNFLTOTAL-26DEC20ATLWAS",
-    "title": "Atlanta vs Washington: Total Points",
+    "event_ticker": "KXNFLTOTAL-26DEC20DETMIN",
+    "title": "Detroit vs Minnesota: Total Points",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNFLTOTAL-26DEC20ATLWAS-20",
-      "yes_sub_title": "Over 19.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.8500",
-      "yes_ask_dollars": "0.8600",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.8500",
-      "volume": null
-     },
-     {
-      "ticker": "KXNFLTOTAL-26DEC20ATLWAS-23",
-      "yes_sub_title": "Over 22.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.7400",
-      "yes_ask_dollars": "0.7500",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.7400",
-      "volume": null
-     },
-     {
-      "ticker": "KXNFLTOTAL-26DEC20ATLWAS-26",
+      "ticker": "KXNFLTOTAL-26DEC20DETMIN-26",
       "yes_sub_title": "Over 25.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6100",
-      "yes_ask_dollars": "0.6200",
+      "yes_bid_dollars": "0.9500",
+      "yes_ask_dollars": "0.9600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6100",
+      "last_price_dollars": "0.9600",
+      "volume": null
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC20DETMIN-29",
+      "yes_sub_title": "Over 28.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9200",
+      "yes_ask_dollars": "0.9400",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9200",
+      "volume": null
+     },
+     {
+      "ticker": "KXNFLTOTAL-26DEC20DETMIN-32",
+      "yes_sub_title": "Over 31.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.8800",
+      "yes_ask_dollars": "0.8900",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.8900",
       "volume": null
      }
     ]
@@ -175,7 +175,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6900",
+      "last_price_dollars": "0.7000",
       "volume": null
      }
     ]
@@ -194,7 +194,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.2000",
+      "yes_bid_dollars": "0.1700",
       "yes_ask_dollars": "0.2100",
       "no_bid": null,
       "no_ask": null,
@@ -208,7 +208,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.2400",
+      "yes_bid_dollars": "0.2500",
       "yes_ask_dollars": "0.2600",
       "no_bid": null,
       "no_ask": null,
@@ -223,11 +223,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.2600",
-      "yes_ask_dollars": "0.2700",
+      "yes_ask_dollars": "0.2800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2800",
+      "last_price_dollars": "0.2700",
       "volume": null
      }
     ]
@@ -261,11 +261,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.8600",
-      "yes_ask_dollars": "0.8700",
+      "yes_ask_dollars": "0.8800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
+      "last_price_dollars": "0.8700",
       "volume": null
      },
      {
@@ -286,53 +286,53 @@
    }
   },
   "KXNCAAMBGAME": {
-   "open_events": 181,
+   "open_events": 159,
    "sample": {
-    "event_ticker": "KXNCAAMBGAME-26DEC20BUMASSL",
-    "title": "Boston University vs UMass Lowell",
+    "event_ticker": "KXNCAAMBGAME-26DEC20CSUFAU",
+    "title": "Colorado St. vs Florida Atlantic",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBGAME-26DEC20BUMASSL-MASSL",
-      "yes_sub_title": "UMass Lowell",
+      "ticker": "KXNCAAMBGAME-26DEC20CSUFAU-FAU",
+      "yes_sub_title": "Florida Atlantic",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.0500",
+      "yes_ask_dollars": "0.0600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0500",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBGAME-26DEC20BUMASSL-BU",
-      "yes_sub_title": "Boston University",
+      "ticker": "KXNCAAMBGAME-26DEC20CSUFAU-CSU",
+      "yes_sub_title": "Colorado St.",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.9400",
+      "yes_ask_dollars": "0.9500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.9500",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBSPREAD": {
-   "open_events": 42,
+   "open_events": 57,
    "sample": {
-    "event_ticker": "KXNCAAMBSPREAD-26DEC20BUMASSL",
-    "title": "Boston University vs UMass Lowell: Spread",
+    "event_ticker": "KXNCAAMBSPREAD-26DEC20CSUFAU",
+    "title": "Colorado St. vs Florida Atlantic: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC20BUMASSL-MASSL21",
-      "yes_sub_title": "UMass Lowell wins by over 20.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC20CSUFAU-FAU18",
+      "yes_sub_title": "Florida Atlantic wins by over 17.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -341,12 +341,12 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0200",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC20BUMASSL-MASSL18",
-      "yes_sub_title": "UMass Lowell wins by over 17.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC20CSUFAU-FAU17",
+      "yes_sub_title": "Florida Atlantic wins by over 16.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -355,12 +355,12 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0300",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC20BUMASSL-MASSL13",
-      "yes_sub_title": "UMass Lowell wins by over 12.5 points",
+      "ticker": "KXNCAAMBSPREAD-26DEC20CSUFAU-FAU12",
+      "yes_sub_title": "Florida Atlantic wins by over 11.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -376,15 +376,15 @@
    }
   },
   "KXNCAAMBTOTAL": {
-   "open_events": 44,
+   "open_events": 59,
    "sample": {
-    "event_ticker": "KXNCAAMBTOTAL-26DEC20BUMASSL",
-    "title": "Boston University vs UMass Lowell: Point Total",
+    "event_ticker": "KXNCAAMBTOTAL-26DEC20CSUFAU",
+    "title": "Colorado St. vs Florida Atlantic: Point Total",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC20BUMASSL-119",
-      "yes_sub_title": "Over 118.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC20CSUFAU-131",
+      "yes_sub_title": "Over 130.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -397,8 +397,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC20BUMASSL-124",
-      "yes_sub_title": "Over 123.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC20CSUFAU-136",
+      "yes_sub_title": "Over 135.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -411,8 +411,8 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC20BUMASSL-128",
-      "yes_sub_title": "Over 127.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC20CSUFAU-141",
+      "yes_sub_title": "Over 140.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -428,105 +428,29 @@
    }
   },
   "KXNBAGAME": {
-   "open_events": 38,
+   "open_events": 35,
    "sample": {
-    "event_ticker": "KXNBAGAME-26DEC20WASBKN",
-    "title": "Washington vs Brooklyn",
+    "event_ticker": "KXNBAGAME-26DEC20SACMIA",
+    "title": "Sacramento vs Miami",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBAGAME-26DEC20WASBKN-WAS",
-      "yes_sub_title": "Washington",
+      "ticker": "KXNBAGAME-26DEC20SACMIA-SAC",
+      "yes_sub_title": "Sacramento",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.4800",
-      "yes_ask_dollars": "0.4900",
+      "yes_bid_dollars": "0.0400",
+      "yes_ask_dollars": "0.0500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.4900",
+      "last_price_dollars": "0.0500",
       "volume": null
      },
      {
-      "ticker": "KXNBAGAME-26DEC20WASBKN-BKN",
-      "yes_sub_title": "Brooklyn",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.5100",
-      "yes_ask_dollars": "0.5200",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.5200",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNBASPREAD": {
-   "open_events": 10,
-   "sample": {
-    "event_ticker": "KXNBASPREAD-26DEC20WASBKN",
-    "title": "Washington vs Brooklyn: Spread",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNBASPREAD-26DEC20WASBKN-BKN30",
-      "yes_sub_title": "Brooklyn wins by over 29.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0100",
-      "yes_ask_dollars": "0.0200",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0200",
-      "volume": null
-     },
-     {
-      "ticker": "KXNBASPREAD-26DEC20WASBKN-BKN28",
-      "yes_sub_title": "Brooklyn wins by over 27.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0200",
-      "yes_ask_dollars": "0.0300",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0300",
-      "volume": null
-     },
-     {
-      "ticker": "KXNBASPREAD-26DEC20WASBKN-BKN26",
-      "yes_sub_title": "Brooklyn wins by over 25.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0300",
-      "yes_ask_dollars": "0.0400",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0300",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNBATOTAL": {
-   "open_events": 10,
-   "sample": {
-    "event_ticker": "KXNBATOTAL-26DEC20WASBKN",
-    "title": "Washington vs Brooklyn: Total Points",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNBATOTAL-26DEC20WASBKN-196",
-      "yes_sub_title": "Over 195.5 points",
+      "ticker": "KXNBAGAME-26DEC20SACMIA-MIA",
+      "yes_sub_title": "Miami",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -537,33 +461,109 @@
       "last_price": null,
       "last_price_dollars": "0.9600",
       "volume": null
-     },
+     }
+    ]
+   }
+  },
+  "KXNBASPREAD": {
+   "open_events": 7,
+   "sample": {
+    "event_ticker": "KXNBASPREAD-26DEC20SACMIA",
+    "title": "Sacramento vs Miami: Spread",
+    "strike_date": null,
+    "markets": [
      {
-      "ticker": "KXNBATOTAL-26DEC20WASBKN-198",
-      "yes_sub_title": "Over 197.5 points",
+      "ticker": "KXNBASPREAD-26DEC20SACMIA-MIA42",
+      "yes_sub_title": "Miami wins by over 41.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9300",
-      "yes_ask_dollars": "0.9400",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9500",
+      "last_price_dollars": "0.0400",
       "volume": null
      },
      {
-      "ticker": "KXNBATOTAL-26DEC20WASBKN-200",
-      "yes_sub_title": "Over 199.5 points",
+      "ticker": "KXNBASPREAD-26DEC20SACMIA-MIA40",
+      "yes_sub_title": "Miami wins by over 39.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9200",
-      "yes_ask_dollars": "0.9300",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9200",
+      "last_price_dollars": "0.0700",
+      "volume": null
+     },
+     {
+      "ticker": "KXNBASPREAD-26DEC20SACMIA-MIA38",
+      "yes_sub_title": "Miami wins by over 37.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0100",
+      "yes_ask_dollars": "0.0200",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNBATOTAL": {
+   "open_events": 7,
+   "sample": {
+    "event_ticker": "KXNBATOTAL-26DEC20SACMIA",
+    "title": "Sacramento vs Miami: Total Points",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNBATOTAL-26DEC20SACMIA-207",
+      "yes_sub_title": "Over 206.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9600",
+      "volume": null
+     },
+     {
+      "ticker": "KXNBATOTAL-26DEC20SACMIA-209",
+      "yes_sub_title": "Over 208.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9900",
+      "volume": null
+     },
+     {
+      "ticker": "KXNBATOTAL-26DEC20SACMIA-211",
+      "yes_sub_title": "Over 210.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9800",
+      "yes_ask_dollars": "0.9900",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9800",
       "volume": null
      }
     ]
@@ -601,7 +601,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2800",
+      "last_price_dollars": "0.2900",
       "volume": null
      },
      {
@@ -662,12 +662,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1100",
-      "yes_ask_dollars": "0.1200",
+      "yes_bid_dollars": "0.1200",
+      "yes_ask_dollars": "0.1300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1200",
+      "last_price_dollars": "0.1300",
       "volume": null
      }
     ]
@@ -691,7 +691,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9600",
+      "last_price_dollars": "0.9500",
       "volume": null
      },
      {
@@ -700,8 +700,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8300",
-      "yes_ask_dollars": "0.8400",
+      "yes_bid_dollars": "0.8400",
+      "yes_ask_dollars": "0.8500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -730,7 +730,7 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261217-20261220",
+    "dates": "20261217-20261221",
     "limit": "1000"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
@@ -738,23 +738,23 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261217-20261220"
+    "dates": "20261217-20261221"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
   }
  ],
  "espn_style": "day",
  "kickoff_times": {
-  "NFL": 28,
-  "College Football": 16,
-  "College Basketball": 202,
-  "NBA": 62,
-  "Premier League": 15
+  "NFL": 17,
+  "College Football": 18,
+  "College Basketball": 201,
+  "NBA": 56,
+  "Premier League": 11
  },
  "skipped": {
   "games_no_teams": 0,
-  "stale_or_wide": 782,
-  "started": 21
+  "stale_or_wide": 1832,
+  "started": 16
  },
  "unmatched_teams": [
   "College Basketball: College of the Ozarks",
