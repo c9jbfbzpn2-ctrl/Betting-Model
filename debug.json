@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:26:02.640290+00:00",
+ "updated": "2026-12-23T01:27:56.080890+00:00",
  "kalshi": {
   "KXNFLGAME": {
    "open_events": 28,
@@ -33,7 +33,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.7600",
+      "last_price_dollars": "0.7500",
       "volume": null
      }
     ]
@@ -123,7 +123,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8700",
+      "last_price_dollars": "0.8800",
       "volume": null
      },
      {
@@ -132,8 +132,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.7800",
-      "yes_ask_dollars": "0.7900",
+      "yes_bid_dollars": "0.8000",
+      "yes_ask_dollars": "0.8100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -144,38 +144,38 @@
    }
   },
   "KXNCAAFGAME": {
-   "open_events": 34,
+   "open_events": 33,
    "sample": {
-    "event_ticker": "KXNCAAFGAME-26DEC22DELMOH",
-    "title": "Delaware vs Miami (OH)",
+    "event_ticker": "KXNCAAFGAME-26DEC22TOLGASO",
+    "title": "Toledo vs Georgia Southern",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFGAME-26DEC22DELMOH-MOH",
-      "yes_sub_title": "Miami (OH)",
+      "ticker": "KXNCAAFGAME-26DEC22TOLGASO-GASO",
+      "yes_sub_title": "Georgia Southern",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.2900",
-      "yes_ask_dollars": "0.3000",
+      "yes_bid_dollars": "0.9300",
+      "yes_ask_dollars": "0.9400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.3000",
+      "last_price_dollars": "0.9400",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFGAME-26DEC22DELMOH-DEL",
-      "yes_sub_title": "Delaware",
+      "ticker": "KXNCAAFGAME-26DEC22TOLGASO-TOL",
+      "yes_sub_title": "Toledo",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.7000",
-      "yes_ask_dollars": "0.7100",
+      "yes_bid_dollars": "0.0600",
+      "yes_ask_dollars": "0.0700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.7100",
+      "last_price_dollars": "0.0600",
       "volume": null
      }
     ]
@@ -184,131 +184,41 @@
   "KXNCAAFSPREAD": {
    "open_events": 21,
    "sample": {
-    "event_ticker": "KXNCAAFSPREAD-26DEC22DELMOH",
-    "title": "Delaware vs Miami (OH): Spread",
+    "event_ticker": "KXNCAAFSPREAD-26DEC22TOLGASO",
+    "title": "Toledo vs Georgia Southern: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFSPREAD-26DEC22DELMOH-DEL21",
-      "yes_sub_title": "Delaware wins by over 20.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC22TOLGASO-GASO34",
+      "yes_sub_title": "Georgia Southern wins by over 33.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1400",
-      "yes_ask_dollars": "0.1500",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1500",
+      "last_price_dollars": "0.0100",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFSPREAD-26DEC22DELMOH-DEL18",
-      "yes_sub_title": "Delaware wins by over 17.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC22TOLGASO-GASO31",
+      "yes_sub_title": "Georgia Southern wins by over 30.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1900",
-      "yes_ask_dollars": "0.2000",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1900",
+      "last_price_dollars": "0.0100",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFSPREAD-26DEC22DELMOH-DEL17",
-      "yes_sub_title": "Delaware wins by over 16.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.2100",
-      "yes_ask_dollars": "0.2200",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.2100",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNCAAFTOTAL": {
-   "open_events": 21,
-   "sample": {
-    "event_ticker": "KXNCAAFTOTAL-26DEC22DELMOH",
-    "title": "Delaware vs Miami (OH): Total Points",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAFTOTAL-26DEC22DELMOH-30",
-      "yes_sub_title": "Over 29.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.7700",
-      "yes_ask_dollars": "0.8800",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9100",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAFTOTAL-26DEC22DELMOH-33",
-      "yes_sub_title": "Over 32.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.7500",
-      "yes_ask_dollars": "0.7600",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.6600",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAFTOTAL-26DEC22DELMOH-36",
-      "yes_sub_title": "Over 35.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.6600",
-      "yes_ask_dollars": "0.6700",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.6300",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNCAAMBGAME": {
-   "open_events": 90,
-   "sample": {
-    "event_ticker": "KXNCAAMBGAME-26DEC22AAMUNCST",
-    "title": "Alabama A&M vs NC St.",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBGAME-26DEC22AAMUNCST-NCST",
-      "yes_sub_title": "NC St.",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9900",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBGAME-26DEC22AAMUNCST-AAMU",
-      "yes_sub_title": "Alabama A&M",
+      "ticker": "KXNCAAFSPREAD-26DEC22TOLGASO-GASO28",
+      "yes_sub_title": "Georgia Southern wins by over 27.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -323,68 +233,16 @@
     ]
    }
   },
-  "KXNCAAMBSPREAD": {
-   "open_events": 88,
+  "KXNCAAFTOTAL": {
+   "open_events": 21,
    "sample": {
-    "event_ticker": "KXNCAAMBSPREAD-26DEC22AAMUNCST",
-    "title": "Alabama A&M vs NC St.: Spread",
+    "event_ticker": "KXNCAAFTOTAL-26DEC22TOLGASO",
+    "title": "Toledo vs Georgia Southern: Total Points",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBSPREAD-26DEC22AAMUNCST-NCST55",
-      "yes_sub_title": "NC St. wins by over 54.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0200",
-      "yes_ask_dollars": "0.0300",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0200",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC22AAMUNCST-NCST52",
-      "yes_sub_title": "NC St. wins by over 51.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0300",
-      "yes_ask_dollars": "0.0700",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0100",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC22AAMUNCST-NCST51",
-      "yes_sub_title": "NC St. wins by over 50.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0200",
-      "yes_ask_dollars": "0.0800",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0300",
-      "volume": null
-     }
-    ]
-   }
-  },
-  "KXNCAAMBTOTAL": {
-   "open_events": 88,
-   "sample": {
-    "event_ticker": "KXNCAAMBTOTAL-26DEC22AAMUNCST",
-    "title": "Alabama A&M vs NC St.: Point Total",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBTOTAL-26DEC22AAMUNCST-115",
-      "yes_sub_title": "Over 114.5 points",
+      "ticker": "KXNCAAFTOTAL-26DEC22TOLGASO-31",
+      "yes_sub_title": "Over 30.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -397,8 +255,46 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC22AAMUNCST-119",
-      "yes_sub_title": "Over 118.5 points",
+      "ticker": "KXNCAAFTOTAL-26DEC22TOLGASO-34",
+      "yes_sub_title": "Over 33.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9900",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAFTOTAL-26DEC22TOLGASO-37",
+      "yes_sub_title": "Over 36.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.2900",
+      "yes_ask_dollars": "0.3000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.3000",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAMBGAME": {
+   "open_events": 49,
+   "sample": {
+    "event_ticker": "KXNCAAMBGAME-26DEC22PROVVILL",
+    "title": "Providence vs Villanova",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAMBGAME-26DEC22PROVVILL-VILL",
+      "yes_sub_title": "Villanova",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -407,21 +303,125 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.9800",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC22AAMUNCST-123",
-      "yes_sub_title": "Over 122.5 points",
+      "ticker": "KXNCAAMBGAME-26DEC22PROVVILL-PROV",
+      "yes_sub_title": "Providence",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9600",
+      "yes_bid_dollars": "0.0100",
+      "yes_ask_dollars": "0.0200",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAMBSPREAD": {
+   "open_events": 49,
+   "sample": {
+    "event_ticker": "KXNCAAMBSPREAD-26DEC22PROVVILL",
+    "title": "Providence vs Villanova: Spread",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC22PROVVILL-VILL28",
+      "yes_sub_title": "Villanova wins by over 27.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0200",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC22PROVVILL-VILL27",
+      "yes_sub_title": "Villanova wins by over 26.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC22PROVVILL-VILL23",
+      "yes_sub_title": "Villanova wins by over 22.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0300",
+      "yes_ask_dollars": "0.0400",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0300",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAMBTOTAL": {
+   "open_events": 49,
+   "sample": {
+    "event_ticker": "KXNCAAMBTOTAL-26DEC22PROVVILL",
+    "title": "Providence vs Villanova: Point Total",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAMBTOTAL-26DEC22PROVVILL-106",
+      "yes_sub_title": "Over 105.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9700",
+      "yes_ask_dollars": "0.9900",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9800",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBTOTAL-26DEC22PROVVILL-110",
+      "yes_sub_title": "Over 109.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9300",
       "yes_ask_dollars": "0.9800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8700",
+      "last_price_dollars": "0.9600",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBTOTAL-26DEC22PROVVILL-114",
+      "yes_sub_title": "Over 113.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.8500",
+      "yes_ask_dollars": "0.8600",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.8500",
       "volume": null
      }
     ]
@@ -440,12 +440,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.4900",
-      "yes_ask_dollars": "0.5000",
+      "yes_bid_dollars": "0.5600",
+      "yes_ask_dollars": "0.5700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.5000",
+      "last_price_dollars": "0.5600",
       "volume": null
      },
      {
@@ -454,19 +454,19 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.5000",
-      "yes_ask_dollars": "0.5100",
+      "yes_bid_dollars": "0.4300",
+      "yes_ask_dollars": "0.4400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.5100",
+      "last_price_dollars": "0.4400",
       "volume": null
      }
     ]
    }
   },
   "KXNBASPREAD": {
-   "open_events": 8,
+   "open_events": 17,
    "sample": {
     "event_ticker": "KXNBASPREAD-26DEC22TORWAS",
     "title": "Toronto vs Washington: Spread",
@@ -478,12 +478,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0300",
-      "yes_ask_dollars": "0.0400",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0400",
+      "last_price_dollars": "0.0100",
       "volume": null
      },
      {
@@ -492,12 +492,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0400",
-      "yes_ask_dollars": "0.0500",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0400",
+      "last_price_dollars": "0.0100",
       "volume": null
      },
      {
@@ -506,19 +506,19 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0500",
-      "yes_ask_dollars": "0.0600",
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0600",
+      "last_price_dollars": "0.0100",
       "volume": null
      }
     ]
    }
   },
   "KXNBATOTAL": {
-   "open_events": 8,
+   "open_events": 17,
    "sample": {
     "event_ticker": "KXNBATOTAL-26DEC22TORWAS",
     "title": "Toronto vs Washington: Total Points",
@@ -530,12 +530,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9600",
-      "yes_ask_dollars": "0.9700",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9700",
+      "last_price_dollars": "0.9500",
       "volume": null
      },
      {
@@ -544,12 +544,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9500",
-      "yes_ask_dollars": "0.9600",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9400",
+      "last_price_dollars": "0.9900",
       "volume": null
      },
      {
@@ -558,19 +558,19 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9400",
-      "yes_ask_dollars": "0.9500",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9400",
+      "last_price_dollars": "0.9900",
       "volume": null
      }
     ]
    }
   },
   "KXEPLGAME": {
-   "open_events": 35,
+   "open_events": 39,
    "sample": {
     "event_ticker": "KXEPLGAME-26DEC26AVLLEE",
     "title": "Aston Villa vs Leeds United",
@@ -587,7 +587,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.4400",
+      "last_price_dollars": "0.4300",
       "volume": null
      },
      {
@@ -601,7 +601,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2900",
+      "last_price_dollars": "0.2800",
       "volume": null
      },
      {
@@ -622,7 +622,7 @@
    }
   },
   "KXEPLSPREAD": {
-   "open_events": 10,
+   "open_events": 13,
    "sample": {
     "event_ticker": "KXEPLSPREAD-26DEC26AVLLEE",
     "title": "Aston Villa vs Leeds United: Spread",
@@ -634,7 +634,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0700",
+      "yes_bid_dollars": "0.0800",
       "yes_ask_dollars": "0.0900",
       "no_bid": null,
       "no_ask": null,
@@ -648,12 +648,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.2000",
-      "yes_ask_dollars": "0.2100",
+      "yes_bid_dollars": "0.2100",
+      "yes_ask_dollars": "0.2200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2000",
+      "last_price_dollars": "0.2200",
       "volume": null
      },
      {
@@ -674,7 +674,7 @@
    }
   },
   "KXEPLTOTAL": {
-   "open_events": 10,
+   "open_events": 13,
    "sample": {
     "event_ticker": "KXEPLTOTAL-26DEC26AVLLEE",
     "title": "Aston Villa vs Leeds United: Total Goals",
@@ -730,7 +730,7 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261219-20261222",
+    "dates": "20261219-20261223",
     "limit": "1000"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
@@ -738,7 +738,7 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261219-20261222"
+    "dates": "20261219-20261223"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
   }
@@ -747,17 +747,16 @@
  "kickoff_times": {
   "NFL": 16,
   "College Football": 19,
-  "College Basketball": 215,
-  "NBA": 56,
-  "Premier League": 13
+  "College Basketball": 178,
+  "NBA": 59,
+  "Premier League": 20
  },
  "skipped": {
   "games_no_teams": 0,
-  "stale_or_wide": 950,
-  "started": 13
+  "stale_or_wide": 458,
+  "started": 44
  },
  "unmatched_teams": [
-  "College Basketball: NC St.",
   "College Football: Jacksonville St."
  ]
 }
