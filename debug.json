@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:33:11.525945+00:00",
+ "updated": "2026-12-24T10:37:40.589388+00:00",
  "kalshi": {
   "KXNFLGAME": {
    "open_events": 32,
@@ -67,11 +67,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.0900",
-      "yes_ask_dollars": "0.1100",
+      "yes_ask_dollars": "0.1000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1100",
+      "last_price_dollars": "0.1000",
       "volume": null
      },
      {
@@ -104,12 +104,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9000",
+      "yes_bid_dollars": "0.9100",
       "yes_ask_dollars": "0.9200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9100",
+      "last_price_dollars": "0.9200",
       "volume": null
      },
      {
@@ -118,12 +118,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8400",
+      "yes_bid_dollars": "0.8500",
       "yes_ask_dollars": "0.8600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8600",
+      "last_price_dollars": "0.8500",
       "volume": null
      },
      {
@@ -132,438 +132,308 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.7700",
+      "yes_bid_dollars": "0.7800",
       "yes_ask_dollars": "0.7900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.7800",
+      "last_price_dollars": "0.7900",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAFGAME": {
-   "open_events": 30,
+   "open_events": 27,
    "sample": {
-    "event_ticker": "KXNCAAFGAME-26DEC23UTSAAFA",
-    "title": "UTSA vs Air Force",
+    "event_ticker": "KXNCAAFGAME-26DEC24WYOTULN",
+    "title": "Wyoming vs Tulane",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFGAME-26DEC23UTSAAFA-AFA",
-      "yes_sub_title": "Air Force",
+      "ticker": "KXNCAAFGAME-26DEC24WYOTULN-TULN",
+      "yes_sub_title": "Tulane",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.4900",
+      "yes_ask_dollars": "0.5100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.5100",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFGAME-26DEC23UTSAAFA-UTSA",
-      "yes_sub_title": "UTSA",
+      "ticker": "KXNCAAFGAME-26DEC24WYOTULN-WYO",
+      "yes_sub_title": "Wyoming",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.5000",
+      "yes_ask_dollars": "0.5100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.5100",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAFSPREAD": {
-   "open_events": 21,
+   "open_events": 18,
    "sample": {
-    "event_ticker": "KXNCAAFSPREAD-26DEC23UTSAAFA",
-    "title": "UTSA vs Air Force: Spread",
+    "event_ticker": "KXNCAAFSPREAD-26DEC24WYOTULN",
+    "title": "Wyoming vs Tulane: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA49",
-      "yes_sub_title": "Air Force wins by over 48.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC24WYOTULN-WYO21",
+      "yes_sub_title": "Wyoming wins by over 20.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.0800",
+      "yes_ask_dollars": "0.0900",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0900",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA46",
-      "yes_sub_title": "Air Force wins by over 45.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC24WYOTULN-WYO18",
+      "yes_sub_title": "Wyoming wins by over 17.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.1100",
+      "yes_ask_dollars": "0.1300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.1100",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFSPREAD-26DEC23UTSAAFA-AFA43",
-      "yes_sub_title": "Air Force wins by over 42.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC24WYOTULN-WYO17",
+      "yes_sub_title": "Wyoming wins by over 16.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.1300",
+      "yes_ask_dollars": "0.1500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.1300",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAFTOTAL": {
-   "open_events": 21,
+   "open_events": 18,
    "sample": {
-    "event_ticker": "KXNCAAFTOTAL-26DEC23UTSAAFA",
-    "title": "UTSA vs Air Force: Total Points",
+    "event_ticker": "KXNCAAFTOTAL-26DEC24WYOTULN",
+    "title": "Wyoming vs Tulane: Total Points",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFTOTAL-26DEC23UTSAAFA-34",
-      "yes_sub_title": "Over 33.5 points",
+      "ticker": "KXNCAAFTOTAL-26DEC24WYOTULN-26",
+      "yes_sub_title": "Over 25.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.9300",
+      "yes_ask_dollars": "0.9400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.9400",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFTOTAL-26DEC23UTSAAFA-37",
-      "yes_sub_title": "Over 36.5 points",
+      "ticker": "KXNCAAFTOTAL-26DEC24WYOTULN-29",
+      "yes_sub_title": "Over 28.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.8900",
+      "yes_ask_dollars": "0.9000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.9000",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFTOTAL-26DEC23UTSAAFA-40",
-      "yes_sub_title": "Over 39.5 points",
+      "ticker": "KXNCAAFTOTAL-26DEC24WYOTULN-32",
+      "yes_sub_title": "Over 31.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.8400",
+      "yes_ask_dollars": "0.8500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.8500",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBGAME": {
-   "open_events": 3,
-   "sample": {
-    "event_ticker": "KXNCAAMBGAME-26DEC23SELADAY",
-    "title": "Southeastern Louisiana vs Dayton",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBGAME-26DEC23SELADAY-DAY",
-      "yes_sub_title": "Dayton",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9900",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBGAME-26DEC23SELADAY-SELA",
-      "yes_sub_title": "Southeastern Louisiana",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0100",
-      "volume": null
-     }
-    ]
-   }
+   "open_events": 0,
+   "sample": null
   },
   "KXNCAAMBSPREAD": {
-   "open_events": 3,
-   "sample": {
-    "event_ticker": "KXNCAAMBSPREAD-26DEC23SELADAY",
-    "title": "Southeastern Louisiana vs Dayton: Spread",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC23SELADAY-DAY42",
-      "yes_sub_title": "Dayton wins by over 41.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0300",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC23SELADAY-DAY40",
-      "yes_sub_title": "Dayton wins by over 39.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0100",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC23SELADAY-DAY35",
-      "yes_sub_title": "Dayton wins by over 34.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.0100",
-      "volume": null
-     }
-    ]
-   }
+   "open_events": 0,
+   "sample": null
   },
   "KXNCAAMBTOTAL": {
-   "open_events": 3,
-   "sample": {
-    "event_ticker": "KXNCAAMBTOTAL-26DEC23SELADAY",
-    "title": "Southeastern Louisiana vs Dayton: Point Total",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBTOTAL-26DEC23SELADAY-118",
-      "yes_sub_title": "Over 117.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9800",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBTOTAL-26DEC23SELADAY-122",
-      "yes_sub_title": "Over 121.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9900",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBTOTAL-26DEC23SELADAY-127",
-      "yes_sub_title": "Over 126.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.9200",
-      "yes_ask_dollars": "0.9300",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.9900",
-      "volume": null
-     }
-    ]
-   }
+   "open_events": 0,
+   "sample": null
   },
   "KXNBAGAME": {
-   "open_events": 41,
+   "open_events": 26,
    "sample": {
-    "event_ticker": "KXNBAGAME-26DEC23CHAORL",
-    "title": "Charlotte vs Orlando",
+    "event_ticker": "KXNBAGAME-26DEC25SASNYK",
+    "title": "San Antonio vs New York",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBAGAME-26DEC23CHAORL-CHA",
-      "yes_sub_title": "Charlotte",
+      "ticker": "KXNBAGAME-26DEC25SASNYK-SAS",
+      "yes_sub_title": "San Antonio",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.5500",
-      "yes_ask_dollars": "0.5600",
+      "yes_bid_dollars": "0.6400",
+      "yes_ask_dollars": "0.6500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.5600",
+      "last_price_dollars": "0.6400",
       "volume": null
      },
      {
-      "ticker": "KXNBAGAME-26DEC23CHAORL-ORL",
-      "yes_sub_title": "Orlando",
+      "ticker": "KXNBAGAME-26DEC25SASNYK-NYK",
+      "yes_sub_title": "New York",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.4400",
-      "yes_ask_dollars": "0.4500",
+      "yes_bid_dollars": "0.3500",
+      "yes_ask_dollars": "0.3600",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.4500",
+      "last_price_dollars": "0.3500",
       "volume": null
      }
     ]
    }
   },
   "KXNBASPREAD": {
-   "open_events": 20,
+   "open_events": 5,
    "sample": {
-    "event_ticker": "KXNBASPREAD-26DEC23CHAORL",
-    "title": "Charlotte vs Orlando: Spread",
+    "event_ticker": "KXNBASPREAD-26DEC25SASNYK",
+    "title": "San Antonio vs New York: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBASPREAD-26DEC23CHAORL-ORL29",
-      "yes_sub_title": "Orlando wins by over 28.5 points",
+      "ticker": "KXNBASPREAD-26DEC25SASNYK-NYK27",
+      "yes_sub_title": "New York wins by over 26.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.0100",
+      "yes_ask_dollars": "0.0200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0200",
       "volume": null
      },
      {
-      "ticker": "KXNBASPREAD-26DEC23CHAORL-ORL27",
-      "yes_sub_title": "Orlando wins by over 26.5 points",
+      "ticker": "KXNBASPREAD-26DEC25SASNYK-NYK25",
+      "yes_sub_title": "New York wins by over 24.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.0100",
+      "yes_ask_dollars": "0.0200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0200",
       "volume": null
      },
      {
-      "ticker": "KXNBASPREAD-26DEC23CHAORL-ORL25",
-      "yes_sub_title": "Orlando wins by over 24.5 points",
+      "ticker": "KXNBASPREAD-26DEC25SASNYK-NYK23",
+      "yes_sub_title": "New York wins by over 22.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0000",
-      "yes_ask_dollars": "0.0100",
+      "yes_bid_dollars": "0.0200",
+      "yes_ask_dollars": "0.0300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0100",
+      "last_price_dollars": "0.0300",
       "volume": null
      }
     ]
    }
   },
   "KXNBATOTAL": {
-   "open_events": 20,
+   "open_events": 5,
    "sample": {
-    "event_ticker": "KXNBATOTAL-26DEC23CHAORL",
-    "title": "Charlotte vs Orlando: Total Points",
+    "event_ticker": "KXNBATOTAL-26DEC25SASNYK",
+    "title": "San Antonio vs New York: Total Points",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNBATOTAL-26DEC23CHAORL-178",
-      "yes_sub_title": "Over 177.5 points",
+      "ticker": "KXNBATOTAL-26DEC25SASNYK-201",
+      "yes_sub_title": "Over 200.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.8200",
+      "yes_ask_dollars": "0.8300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.8300",
       "volume": null
      },
      {
-      "ticker": "KXNBATOTAL-26DEC23CHAORL-180",
-      "yes_sub_title": "Over 179.5 points",
+      "ticker": "KXNBATOTAL-26DEC25SASNYK-203",
+      "yes_sub_title": "Over 202.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.7700",
+      "yes_ask_dollars": "0.7800",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.7700",
       "volume": null
      },
      {
-      "ticker": "KXNBATOTAL-26DEC23CHAORL-182",
-      "yes_sub_title": "Over 181.5 points",
+      "ticker": "KXNBATOTAL-26DEC25SASNYK-205",
+      "yes_sub_title": "Over 204.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.7300",
+      "yes_ask_dollars": "0.7400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.7400",
       "volume": null
      }
     ]
@@ -634,7 +504,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0800",
+      "yes_bid_dollars": "0.0700",
       "yes_ask_dollars": "0.0900",
       "no_bid": null,
       "no_ask": null,
@@ -662,7 +532,7 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1100",
+      "yes_bid_dollars": "0.1000",
       "yes_ask_dollars": "0.1200",
       "no_bid": null,
       "no_ask": null,
@@ -701,11 +571,11 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.7500",
-      "yes_ask_dollars": "0.7600",
+      "yes_ask_dollars": "0.7700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.7500",
+      "last_price_dollars": "0.7700",
       "volume": null
      },
      {
@@ -719,7 +589,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.5100",
+      "last_price_dollars": "0.5200",
       "volume": null
      }
     ]
@@ -753,8 +623,8 @@
  },
  "skipped": {
   "games_no_teams": 0,
-  "stale_or_wide": 52,
-  "started": 21
+  "stale_or_wide": 250,
+  "started": 0
  },
  "unmatched_teams": []
 }
