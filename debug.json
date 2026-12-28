@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:49:25.774164+00:00",
+ "updated": "2026-12-28T22:40:11.389394+00:00",
  "kalshi": {
   "KXNFLGAME": {
    "open_events": 17,
@@ -57,7 +57,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0600",
+      "last_price_dollars": "0.0700",
       "volume": null
      },
      {
@@ -66,12 +66,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.1000",
-      "yes_ask_dollars": "0.1100",
+      "yes_bid_dollars": "0.1200",
+      "yes_ask_dollars": "0.1300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0900",
+      "last_price_dollars": "0.1200",
       "volume": null
      },
      {
@@ -85,7 +85,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1500",
+      "last_price_dollars": "0.1700",
       "volume": null
      }
     ]
@@ -109,7 +109,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9500",
+      "last_price_dollars": "0.9600",
       "volume": null
      },
      {
@@ -123,7 +123,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9200",
+      "last_price_dollars": "0.9300",
       "volume": null
      },
      {
@@ -132,70 +132,70 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8800",
-      "yes_ask_dollars": "0.8900",
+      "yes_bid_dollars": "0.9000",
+      "yes_ask_dollars": "0.9100",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8800",
+      "last_price_dollars": "0.9000",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAFGAME": {
-   "open_events": 20,
+   "open_events": 19,
    "sample": {
-    "event_ticker": "KXNCAAFGAME-26DEC28ARMYVT",
-    "title": "Army vs Virginia Tech",
+    "event_ticker": "KXNCAAFGAME-26DEC28DUKEARIZ",
+    "title": "Duke vs Arizona",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFGAME-26DEC28ARMYVT-VT",
-      "yes_sub_title": "Virginia Tech",
+      "ticker": "KXNCAAFGAME-26DEC28DUKEARIZ-ARIZ",
+      "yes_sub_title": "Arizona",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.3700",
-      "yes_ask_dollars": "0.3800",
+      "yes_bid_dollars": "0.7600",
+      "yes_ask_dollars": "0.7700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.3700",
+      "last_price_dollars": "0.7700",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
-      "yes_sub_title": "Army",
+      "ticker": "KXNCAAFGAME-26DEC28DUKEARIZ-DUKE",
+      "yes_sub_title": "Duke",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6200",
-      "yes_ask_dollars": "0.6300",
+      "yes_bid_dollars": "0.2300",
+      "yes_ask_dollars": "0.2400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6300",
+      "last_price_dollars": "0.2400",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAFSPREAD": {
-   "open_events": 19,
+   "open_events": 18,
    "sample": {
-    "event_ticker": "KXNCAAFSPREAD-26DEC28ARMYVT",
-    "title": "Army vs Virginia Tech: Spread",
+    "event_ticker": "KXNCAAFSPREAD-26DEC28DUKEARIZ",
+    "title": "Duke vs Arizona: Spread",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFSPREAD-26DEC28ARMYVT-VT21",
-      "yes_sub_title": "Virginia Tech wins by over 20.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC28DUKEARIZ-ARIZ30",
+      "yes_sub_title": "Arizona wins by over 29.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0300",
-      "yes_ask_dollars": "0.0500",
+      "yes_bid_dollars": "0.0600",
+      "yes_ask_dollars": "0.1200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -203,112 +203,164 @@
       "volume": null
      },
      {
-      "ticker": "KXNCAAFSPREAD-26DEC28ARMYVT-VT18",
-      "yes_sub_title": "Virginia Tech wins by over 17.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC28DUKEARIZ-ARIZ27",
+      "yes_sub_title": "Arizona wins by over 26.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0600",
-      "yes_ask_dollars": "0.0700",
+      "yes_bid_dollars": "0.1100",
+      "yes_ask_dollars": "0.1200",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0600",
+      "last_price_dollars": "0.1200",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFSPREAD-26DEC28ARMYVT-VT17",
-      "yes_sub_title": "Virginia Tech wins by over 16.5 points",
+      "ticker": "KXNCAAFSPREAD-26DEC28DUKEARIZ-ARIZ24",
+      "yes_sub_title": "Arizona wins by over 23.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.0700",
-      "yes_ask_dollars": "0.0800",
+      "yes_bid_dollars": "0.1600",
+      "yes_ask_dollars": "0.1700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.1400",
+      "last_price_dollars": "0.1600",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAFTOTAL": {
-   "open_events": 19,
+   "open_events": 18,
    "sample": {
-    "event_ticker": "KXNCAAFTOTAL-26DEC28ARMYVT",
-    "title": "Army vs Virginia Tech: Total Points",
+    "event_ticker": "KXNCAAFTOTAL-26DEC28DUKEARIZ",
+    "title": "Duke vs Arizona: Total Points",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAFTOTAL-26DEC28ARMYVT-30",
-      "yes_sub_title": "Over 29.5 points",
+      "ticker": "KXNCAAFTOTAL-26DEC28DUKEARIZ-32",
+      "yes_sub_title": "Over 31.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.8600",
-      "yes_ask_dollars": "0.8700",
+      "yes_bid_dollars": "0.7600",
+      "yes_ask_dollars": "0.7700",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8600",
+      "last_price_dollars": "0.7800",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFTOTAL-26DEC28ARMYVT-33",
-      "yes_sub_title": "Over 32.5 points",
+      "ticker": "KXNCAAFTOTAL-26DEC28DUKEARIZ-35",
+      "yes_sub_title": "Over 34.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.7900",
-      "yes_ask_dollars": "0.8000",
+      "yes_bid_dollars": "0.6900",
+      "yes_ask_dollars": "0.7000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.7900",
+      "last_price_dollars": "0.7200",
       "volume": null
      },
      {
-      "ticker": "KXNCAAFTOTAL-26DEC28ARMYVT-36",
-      "yes_sub_title": "Over 35.5 points",
+      "ticker": "KXNCAAFTOTAL-26DEC28DUKEARIZ-38",
+      "yes_sub_title": "Over 37.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.7200",
-      "yes_ask_dollars": "0.7300",
+      "yes_bid_dollars": "0.5900",
+      "yes_ask_dollars": "0.6000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6900",
+      "last_price_dollars": "0.6100",
       "volume": null
      }
     ]
    }
   },
   "KXNCAAMBGAME": {
-   "open_events": 180,
+   "open_events": 181,
    "sample": {
-    "event_ticker": "KXNCAAMBGAME-26DEC28CAIRDREX",
-    "title": "Cairn vs Drexel",
+    "event_ticker": "KXNCAAMBGAME-26DEC28CHSOODU",
+    "title": "Charleston Southern vs Old Dominion",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBGAME-26DEC28CAIRDREX-DREX",
-      "yes_sub_title": "Drexel",
+      "ticker": "KXNCAAMBGAME-26DEC28CHSOODU-ODU",
+      "yes_sub_title": "Old Dominion",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "1.0000",
+      "yes_bid_dollars": "0.6400",
+      "yes_ask_dollars": "0.6500",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9900",
+      "last_price_dollars": "0.6500",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBGAME-26DEC28CAIRDREX-CAIR",
-      "yes_sub_title": "Cairn",
+      "ticker": "KXNCAAMBGAME-26DEC28CHSOODU-CHSO",
+      "yes_sub_title": "Charleston Southern",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.3500",
+      "yes_ask_dollars": "0.3600",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.3600",
+      "volume": null
+     }
+    ]
+   }
+  },
+  "KXNCAAMBSPREAD": {
+   "open_events": 54,
+   "sample": {
+    "event_ticker": "KXNCAAMBSPREAD-26DEC28CHSOODU",
+    "title": "Charleston Southern vs Old Dominion: Spread",
+    "strike_date": null,
+    "markets": [
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC28CHSOODU-ODU39",
+      "yes_sub_title": "Old Dominion wins by over 38.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC28CHSOODU-ODU34",
+      "yes_sub_title": "Old Dominion wins by over 33.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.0000",
+      "yes_ask_dollars": "0.0100",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.0100",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBSPREAD-26DEC28CHSOODU-ODU29",
+      "yes_sub_title": "Old Dominion wins by over 28.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
@@ -323,112 +375,60 @@
     ]
    }
   },
-  "KXNCAAMBSPREAD": {
-   "open_events": 30,
-   "sample": {
-    "event_ticker": "KXNCAAMBSPREAD-26DEC28CAIRDREX",
-    "title": "Cairn vs Drexel: Spread",
-    "strike_date": null,
-    "markets": [
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC28CAIRDREX-DREX46",
-      "yes_sub_title": "Drexel wins by over 45.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.6700",
-      "yes_ask_dollars": "0.6900",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.6600",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC28CAIRDREX-DREX41",
-      "yes_sub_title": "Drexel wins by over 40.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.6900",
-      "yes_ask_dollars": "0.7300",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.6900",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBSPREAD-26DEC28CAIRDREX-DREX36",
-      "yes_sub_title": "Drexel wins by over 35.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.7000",
-      "yes_ask_dollars": "0.7500",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.6100",
-      "volume": null
-     }
-    ]
-   }
-  },
   "KXNCAAMBTOTAL": {
-   "open_events": 30,
+   "open_events": 55,
    "sample": {
-    "event_ticker": "KXNCAAMBTOTAL-26DEC28CAIRDREX",
-    "title": "Cairn vs Drexel: Point Total",
+    "event_ticker": "KXNCAAMBTOTAL-26DEC28CHSOODU",
+    "title": "Charleston Southern vs Old Dominion: Point Total",
     "strike_date": null,
     "markets": [
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC28CAIRDREX-129",
+      "ticker": "KXNCAAMBTOTAL-26DEC28CHSOODU-124",
+      "yes_sub_title": "Over 123.5 points",
+      "status": "active",
+      "yes_bid": null,
+      "yes_ask": null,
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
+      "no_bid": null,
+      "no_ask": null,
+      "last_price": null,
+      "last_price_dollars": "0.9900",
+      "volume": null
+     },
+     {
+      "ticker": "KXNCAAMBTOTAL-26DEC28CHSOODU-129",
       "yes_sub_title": "Over 128.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.7700",
-      "yes_ask_dollars": "0.8400",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.8600",
+      "last_price_dollars": "0.9900",
       "volume": null
      },
      {
-      "ticker": "KXNCAAMBTOTAL-26DEC28CAIRDREX-134",
-      "yes_sub_title": "Over 133.5 points",
+      "ticker": "KXNCAAMBTOTAL-26DEC28CHSOODU-133",
+      "yes_sub_title": "Over 132.5 points",
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6500",
-      "yes_ask_dollars": "0.7600",
+      "yes_bid_dollars": "0.9900",
+      "yes_ask_dollars": "1.0000",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
-      "volume": null
-     },
-     {
-      "ticker": "KXNCAAMBTOTAL-26DEC28CAIRDREX-138",
-      "yes_sub_title": "Over 137.5 points",
-      "status": "active",
-      "yes_bid": null,
-      "yes_ask": null,
-      "yes_bid_dollars": "0.6000",
-      "yes_ask_dollars": "0.6700",
-      "no_bid": null,
-      "no_ask": null,
-      "last_price": null,
-      "last_price_dollars": "0.6000",
+      "last_price_dollars": "0.9900",
       "volume": null
      }
     ]
    }
   },
   "KXNBAGAME": {
-   "open_events": 31,
+   "open_events": 32,
    "sample": {
     "event_ticker": "KXNBAGAME-26DEC28NOPTOR",
     "title": "New Orleans vs Toronto",
@@ -454,19 +454,19 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.6300",
-      "yes_ask_dollars": "0.6400",
+      "yes_bid_dollars": "0.6200",
+      "yes_ask_dollars": "0.6300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.6400",
+      "last_price_dollars": "0.6200",
       "volume": null
      }
     ]
    }
   },
   "KXNBASPREAD": {
-   "open_events": 4,
+   "open_events": 5,
    "sample": {
     "event_ticker": "KXNBASPREAD-26DEC28NOPTOR",
     "title": "New Orleans vs Toronto: Spread",
@@ -493,7 +493,7 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.0200",
-      "yes_ask_dollars": "0.0400",
+      "yes_ask_dollars": "0.0300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -507,18 +507,18 @@
       "yes_bid": null,
       "yes_ask": null,
       "yes_bid_dollars": "0.0300",
-      "yes_ask_dollars": "0.0500",
+      "yes_ask_dollars": "0.0400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
+      "last_price_dollars": "0.0300",
       "volume": null
      }
     ]
    }
   },
   "KXNBATOTAL": {
-   "open_events": 4,
+   "open_events": 5,
    "sample": {
     "event_ticker": "KXNBATOTAL-26DEC28NOPTOR",
     "title": "New Orleans vs Toronto: Total Points",
@@ -535,7 +535,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.9400",
+      "last_price_dollars": "0.9500",
       "volume": null
      },
      {
@@ -544,12 +544,12 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.9200",
+      "yes_bid_dollars": "0.9300",
       "yes_ask_dollars": "0.9400",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
+      "last_price_dollars": "0.9300",
       "volume": null
      },
      {
@@ -563,7 +563,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0000",
+      "last_price_dollars": "0.9200",
       "volume": null
      }
     ]
@@ -587,7 +587,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2100",
+      "last_price_dollars": "0.2200",
       "volume": null
      },
      {
@@ -596,8 +596,8 @@
       "status": "active",
       "yes_bid": null,
       "yes_ask": null,
-      "yes_bid_dollars": "0.5100",
-      "yes_ask_dollars": "0.5200",
+      "yes_bid_dollars": "0.5200",
+      "yes_ask_dollars": "0.5300",
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
@@ -653,7 +653,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.0600",
+      "last_price_dollars": "0.0700",
       "volume": null
      },
      {
@@ -667,7 +667,7 @@
       "no_bid": null,
       "no_ask": null,
       "last_price": null,
-      "last_price_dollars": "0.2600",
+      "last_price_dollars": "0.2700",
       "volume": null
      }
     ]
@@ -730,7 +730,7 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261224-20261228",
+    "dates": "20261225-20261228",
     "limit": "1000"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
@@ -738,7 +738,7 @@
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
    "params": {
-    "dates": "20261224-20261228"
+    "dates": "20261225-20261228"
    },
    "error": "HTTP 400: '{\"code\":400,\"message\":\"Failed to get events endpoint.\"}'"
   }
@@ -753,22 +753,18 @@
  },
  "skipped": {
   "games_no_teams": 0,
-  "stale_or_wide": 600,
-  "started": 0
+  "stale_or_wide": 1511,
+  "started": 4
  },
  "unmatched_teams": [
   "College Basketball: Aquinas College",
-  "College Basketball: Cairn",
   "College Basketball: Columbia College",
-  "College Basketball: Florida Tech",
   "College Basketball: Jacksonville St.",
   "College Basketball: Johns Hopkins",
-  "College Basketball: Morris College",
   "College Basketball: NC St.",
   "College Basketball: New Orleans",
   "College Basketball: Regent",
   "College Basketball: Spartanburg Methodist",
-  "College Basketball: St. Thomas (FL)",
   "College Basketball: USC Upstate",
   "College Basketball: University at Albany"
  ]
